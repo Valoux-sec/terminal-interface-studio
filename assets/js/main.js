@@ -1,6 +1,6 @@
 /* ==========================================================================
-   TERMINAL INTERFACE STUDIO — interactions légères
-   Header au scroll · menu mobile · apparition des sections · scrollspy · année
+   TERMINAL INTERFACE STUDIO, interactions légères
+   Langue FR/EN · header au scroll · menu mobile · apparition · scrollspy · année
    ========================================================================== */
 (function () {
   'use strict';
@@ -8,6 +8,41 @@
   var header = document.getElementById('site-header');
   var navToggle = header ? header.querySelector('.nav-toggle') : null;
   var navPanel = document.getElementById('nav-panel');
+
+  /* ---------- Bilingue FR / EN ---------- */
+  var langButtons = Array.prototype.slice.call(document.querySelectorAll('[data-lang-set]'));
+
+  function getLang() {
+    return document.documentElement.getAttribute('data-lang') === 'en' ? 'en' : 'fr';
+  }
+
+  function syncLangButtons() {
+    var current = getLang();
+    langButtons.forEach(function (btn) {
+      btn.setAttribute('aria-pressed', btn.getAttribute('data-lang-set') === current ? 'true' : 'false');
+    });
+  }
+
+  function setLang(lang) {
+    document.documentElement.setAttribute('lang', lang);
+    document.documentElement.setAttribute('data-lang', lang);
+    try {
+      localStorage.setItem('tis-lang', lang);
+      var url = new URL(window.location.href);
+      if (lang === 'fr') url.searchParams.delete('lang');
+      else url.searchParams.set('lang', lang);
+      window.history.replaceState({ lang: lang }, '', url.toString());
+    } catch (e) { /* stockage indisponible : la bascule reste fonctionnelle */ }
+    syncLangButtons();
+  }
+
+  langButtons.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      setLang(btn.getAttribute('data-lang-set'));
+    });
+  });
+
+  syncLangButtons();
 
   /* ---------- Header au scroll ---------- */
   function onScroll() {

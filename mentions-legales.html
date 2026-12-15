@@ -1,12 +1,25 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="fr" data-lang="fr">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Mentions légales — Terminal Interface Studio</title>
+  <title>Mentions légales, Terminal Interface Studio</title>
   <meta name="description" content="Mentions légales de Terminal Interface Studio : éditeur, hébergeur, propriété intellectuelle et droit applicable.">
   <meta name="theme-color" content="#090909">
+  <link rel="alternate" hreflang="fr" href="mentions-legales.html">
+  <link rel="alternate" hreflang="en" href="mentions-legales.html?lang=en">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23090909'/%3E%3Crect x='6' y='6' width='20' height='20' rx='2' fill='none' stroke='%23B5FF6D' stroke-width='2.5'/%3E%3Crect x='13' y='13' width='6' height='6' fill='%23B5FF6D'/%3E%3C/svg%3E">
+  <script>
+    (function () {
+      try {
+        var q = new URLSearchParams(location.search).get('lang');
+        var s = localStorage.getItem('tis-lang');
+        var l = q || s || ((navigator.language || '').toLowerCase().indexOf('en') === 0 ? 'en' : 'fr');
+        document.documentElement.setAttribute('lang', l);
+        document.documentElement.setAttribute('data-lang', l);
+      } catch (e) {}
+    })();
+  </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -14,21 +27,27 @@
 </head>
 <body>
 
-  <a class="skip-link" href="#main">Aller au contenu</a>
+  <a class="skip-link" href="#main"><span class="lang-fr">Aller au contenu</span><span class="lang-en">Skip to content</span></a>
 
   <header class="site-header" id="site-header">
     <div class="header-inner">
-      <a class="brand" href="index.html" aria-label="Terminal Interface Studio — accueil">
+      <a class="brand" href="index.html" aria-label="Terminal Interface Studio">
         <span class="brand-mark" aria-hidden="true"></span>
         TERMINAL INTERFACE STUDIO
       </a>
       <nav class="nav" aria-label="Navigation principale">
-        <a href="index.html#projects">Projets</a>
-        <a href="index.html#studio">Studio</a>
-        <a href="index.html#contact">Contact</a>
+        <a href="index.html#projects"><span class="lang-fr">Projets</span><span class="lang-en">Projects</span></a>
+        <a href="index.html#studio"><span class="lang-fr">Studio</span><span class="lang-en">Studio</span></a>
+        <a href="index.html#contact"><span class="lang-fr">Contact</span><span class="lang-en">Contact</span></a>
       </nav>
+      <div class="lang-switch" role="group" aria-label="Langue / Language">
+        <button type="button" class="lang-btn" data-lang-set="fr" aria-pressed="true">FR</button>
+        <span class="lang-sep" aria-hidden="true">/</span>
+        <button type="button" class="lang-btn" data-lang-set="en" aria-pressed="false">EN</button>
+      </div>
       <a class="header-cta" href="mailto:contact@terminal-interface.studio">
-        Nous contacter <span class="arrow" aria-hidden="true">→</span>
+        <span class="lang-fr">Nous contacter</span><span class="lang-en">Contact us</span>
+        <span class="arrow" aria-hidden="true">→</span>
       </a>
       <button class="nav-toggle" aria-expanded="false" aria-controls="nav-panel" aria-label="Menu">
         <span></span><span></span><span></span>
@@ -36,10 +55,21 @@
     </div>
     <nav class="nav-panel" id="nav-panel" aria-label="Navigation mobile">
       <ul>
-        <li><a href="index.html#projects">Projets</a></li>
-        <li><a href="index.html#studio">Studio</a></li>
-        <li><a href="index.html#contact">Contact</a></li>
-        <li><a href="mailto:contact@terminal-interface.studio">Nous contacter</a></li>
+        <li><a href="index.html#projects"><span class="lang-fr">Projets</span><span class="lang-en">Projects</span></a></li>
+        <li><a href="index.html#studio"><span class="lang-fr">Studio</span><span class="lang-en">Studio</span></a></li>
+        <li><a href="index.html#contact"><span class="lang-fr">Contact</span><span class="lang-en">Contact</span></a></li>
+        <li>
+          <a href="mailto:contact@terminal-interface.studio">
+            <span class="lang-fr">Nous contacter</span><span class="lang-en">Contact us</span>
+          </a>
+        </li>
+        <li>
+          <div class="lang-switch" role="group" aria-label="Langue / Language">
+            <button type="button" class="lang-btn" data-lang-set="fr" aria-pressed="true">FR</button>
+            <span class="lang-sep" aria-hidden="true">/</span>
+            <button type="button" class="lang-btn" data-lang-set="en" aria-pressed="false">EN</button>
+          </div>
+        </li>
       </ul>
     </nav>
   </header>
@@ -47,79 +77,91 @@
   <main id="main">
     <section class="legal-hero">
       <div class="container">
-        <p class="eyebrow">Document légal — Informations</p>
-        <h1 class="legal-title">Mentions légales</h1>
-        <span class="legal-updated mono">Dernière mise à jour — 01/01/2026</span>
+        <p class="eyebrow">
+          <span class="lang-fr">Document légal, informations</span>
+          <span class="lang-en">Legal document, company information</span>
+        </p>
+        <h1 class="legal-title">
+          <span class="lang-fr">Mentions légales</span>
+          <span class="lang-en">Legal notice</span>
+        </h1>
+        <span class="legal-updated mono">
+          <span class="lang-fr">Dernière mise à jour : 15/12/2026</span>
+          <span class="lang-en">Last updated: December 15, 2026</span>
+        </span>
       </div>
     </section>
 
     <div class="container">
       <div class="legal-layout">
         <nav class="toc" aria-label="Table des matières">
-          <p class="toc-title mono">Sommaire</p>
+          <p class="toc-title mono">
+            <span class="lang-fr">Sommaire</span>
+            <span class="lang-en">Contents</span>
+          </p>
           <ul>
-            <li><a href="#editeur">Éditeur du site</a></li>
-            <li><a href="#publication">Responsable de la publication</a></li>
-            <li><a href="#hebergement">Hébergeur</a></li>
-            <li><a href="#propriete">Propriété intellectuelle</a></li>
-            <li><a href="#liens">Liens hypertextes</a></li>
-            <li><a href="#droit">Droit applicable</a></li>
+            <li><a href="#editeur"><span class="lang-fr">Éditeur du site</span><span class="lang-en">Site publisher</span></a></li>
+            <li><a href="#publication"><span class="lang-fr">Responsable de la publication</span><span class="lang-en">Publication director</span></a></li>
+            <li><a href="#hebergement"><span class="lang-fr">Hébergeur</span><span class="lang-en">Hosting</span></a></li>
+            <li><a href="#propriete"><span class="lang-fr">Propriété intellectuelle</span><span class="lang-en">Intellectual property</span></a></li>
+            <li><a href="#liens"><span class="lang-fr">Liens hypertextes</span><span class="lang-en">Hyperlinks</span></a></li>
+            <li><a href="#droit"><span class="lang-fr">Droit applicable</span><span class="lang-en">Governing law</span></a></li>
           </ul>
         </nav>
 
         <div class="legal-content prose">
-          <h2 id="editeur">1. Éditeur du site</h2>
+          <h2 id="editeur">1. <span class="lang-fr">Éditeur du site</span><span class="lang-en">Site publisher</span></h2>
           <p>
-            Le site <strong>terminal-interface-studio</strong> est édité par
-            <strong>Terminal Interface Studio</strong>, studio indépendant de développement
-            de jeux vidéo.
+            <span class="lang-fr">Le site <strong>terminal-interface-studio</strong> est édité par <strong>Terminal Interface Studio</strong>, studio indépendant de développement de jeux vidéo.</span>
+            <span class="lang-en">The website <strong>terminal-interface-studio</strong> is published by <strong>Terminal Interface Studio</strong>, an independent game development studio.</span>
           </p>
           <ul>
-            <li>Adresse : <em>à compléter</em></li>
-            <li>E-mail : <a href="mailto:contact@terminal-interface.studio">contact@terminal-interface.studio</a></li>
-            <li>Numéro SIRET : <em>à compléter</em></li>
+            <li>
+              <span class="lang-fr">Adresse : <em>à compléter</em></span>
+              <span class="lang-en">Address: <em>to be completed</em></span>
+            </li>
+            <li>
+              <span class="lang-fr">E-mail : <a href="mailto:contact@terminal-interface.studio">contact@terminal-interface.studio</a></span>
+              <span class="lang-en">Email: <a href="mailto:contact@terminal-interface.studio">contact@terminal-interface.studio</a></span>
+            </li>
+            <li>
+              <span class="lang-fr">Numéro SIRET : <em>à compléter</em></span>
+              <span class="lang-en">SIRET number: <em>to be completed</em></span>
+            </li>
           </ul>
 
-          <h2 id="publication">2. Responsable de la publication</h2>
+          <h2 id="publication">2. <span class="lang-fr">Responsable de la publication</span><span class="lang-en">Publication director</span></h2>
           <p>
-            Le responsable de la publication est le représentant légal de
-            Terminal Interface Studio. Pour le contacter, écrivez à
-            <a href="mailto:contact@terminal-interface.studio">contact@terminal-interface.studio</a>.
+            <span class="lang-fr">Le responsable de la publication est le représentant légal de Terminal Interface Studio. Pour le contacter, écrivez à <a href="mailto:contact@terminal-interface.studio">contact@terminal-interface.studio</a>.</span>
+            <span class="lang-en">The publication director is the legal representative of Terminal Interface Studio. To contact them, write to <a href="mailto:contact@terminal-interface.studio">contact@terminal-interface.studio</a>.</span>
           </p>
 
-          <h2 id="hebergement">3. Hébergeur</h2>
+          <h2 id="hebergement">3. <span class="lang-fr">Hébergeur</span><span class="lang-en">Hosting</span></h2>
           <p>
-            Le site est hébergé par <strong>GitHub, Inc.</strong>,
-            88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis.
-            Le service utilisé est GitHub Pages.
+            <span class="lang-fr">Le site est hébergé par <strong>GitHub, Inc.</strong>, 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis. Le service utilisé est GitHub Pages.</span>
+            <span class="lang-en">The website is hosted by <strong>GitHub, Inc.</strong>, 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, United States. The service used is GitHub Pages.</span>
           </p>
 
-          <h2 id="propriete">4. Propriété intellectuelle</h2>
+          <h2 id="propriete">4. <span class="lang-fr">Propriété intellectuelle</span><span class="lang-en">Intellectual property</span></h2>
           <p>
-            L'ensemble des contenus de ce site — textes, illustrations, logos,
-            éléments graphiques et code source — est la propriété exclusive de
-            Terminal Interface Studio, sauf mention contraire, et est protégé
-            par le droit d'auteur.
+            <span class="lang-fr">L'ensemble des contenus de ce site (textes, illustrations, logos, éléments graphiques et code source) est la propriété exclusive de Terminal Interface Studio, sauf mention contraire, et est protégé par le droit d'auteur.</span>
+            <span class="lang-en">All content on this website (text, illustrations, logos, graphics and source code) is the exclusive property of Terminal Interface Studio, unless stated otherwise, and is protected by copyright.</span>
           </p>
           <p>
-            Toute reproduction, représentation ou adaptation, totale ou partielle,
-            sans autorisation écrite préalable, est interdite. Les noms
-            <em>Galaxy Siege Renewed</em> et <em>Solarmax Renewed</em> sont des
-            marques de Terminal Interface Studio.
+            <span class="lang-fr">Toute reproduction, représentation ou adaptation, totale ou partielle, sans autorisation écrite préalable, est interdite. Les noms <em>Galaxy Siege Renewed</em> et <em>Solarmax Renewed</em> sont des marques de Terminal Interface Studio.</span>
+            <span class="lang-en">Any reproduction, representation or adaptation, in whole or in part, without prior written permission is prohibited. The names <em>Galaxy Siege Renewed</em> and <em>Solarmax Renewed</em> are trademarks of Terminal Interface Studio.</span>
           </p>
 
-          <h2 id="liens">5. Liens hypertextes</h2>
+          <h2 id="liens">5. <span class="lang-fr">Liens hypertextes</span><span class="lang-en">Hyperlinks</span></h2>
           <p>
-            Le site peut contenir des liens vers des ressources tierces.
-            Terminal Interface Studio n'exerce aucun contrôle sur ces ressources
-            et décline toute responsabilité quant à leur contenu.
+            <span class="lang-fr">Le site peut contenir des liens vers des ressources tierces. Terminal Interface Studio n'exerce aucun contrôle sur ces ressources et décline toute responsabilité quant à leur contenu.</span>
+            <span class="lang-en">The website may contain links to third-party resources. Terminal Interface Studio exercises no control over these resources and declines all responsibility for their content.</span>
           </p>
 
-          <h2 id="droit">6. Droit applicable</h2>
+          <h2 id="droit">6. <span class="lang-fr">Droit applicable</span><span class="lang-en">Governing law</span></h2>
           <p>
-            Les présentes mentions légales sont soumises au droit français.
-            En cas de litige, et à défaut de résolution amiable, les tribunaux
-            français seront compétents.
+            <span class="lang-fr">Les présentes mentions légales sont soumises au droit français. En cas de litige, et à défaut de résolution amiable, les tribunaux français seront compétents.</span>
+            <span class="lang-en">This legal notice is governed by French law. In the event of a dispute, and failing an amicable resolution, the French courts shall have jurisdiction.</span>
           </p>
         </div>
       </div>
@@ -134,30 +176,36 @@
             <span class="brand-mark" aria-hidden="true"></span>
             TERMINAL INTERFACE STUDIO
           </a>
-          <p>Independent game development. Building immersive digital experiences.</p>
-          <span class="mono">France — Remote</span>
+          <p>Independent game development.<br>Building immersive digital experiences.</p>
+          <span class="mono">France · Remote</span>
         </div>
         <div class="footer-col">
           <h3 class="mono">Studio</h3>
           <ul>
-            <li><a href="index.html">Accueil</a></li>
-            <li><a href="index.html#projects">Projets</a></li>
-            <li><a href="index.html#studio">Studio</a></li>
-            <li><a href="index.html#contact">Contact</a></li>
+            <li><a href="index.html"><span class="lang-fr">Accueil</span><span class="lang-en">Home</span></a></li>
+            <li><a href="index.html#projects"><span class="lang-fr">Projets</span><span class="lang-en">Projects</span></a></li>
+            <li><a href="index.html#studio"><span class="lang-fr">Studio</span><span class="lang-en">Studio</span></a></li>
+            <li><a href="index.html#contact"><span class="lang-fr">Contact</span><span class="lang-en">Contact</span></a></li>
           </ul>
         </div>
         <div class="footer-col">
-          <h3 class="mono">Légal</h3>
+          <h3 class="mono">
+            <span class="lang-fr">Légal</span>
+            <span class="lang-en">Legal</span>
+          </h3>
           <ul>
-            <li><a href="confidentialite.html">Confidentialité</a></li>
-            <li><a href="mentions-legales.html">Mentions légales</a></li>
-            <li><a href="conditions-generales.html">CGU</a></li>
+            <li><a href="confidentialite.html"><span class="lang-fr">Confidentialité</span><span class="lang-en">Privacy</span></a></li>
+            <li><a href="mentions-legales.html"><span class="lang-fr">Mentions légales</span><span class="lang-en">Legal notice</span></a></li>
+            <li><a href="conditions-generales.html"><span class="lang-fr">CGU</span><span class="lang-en">Terms</span></a></li>
           </ul>
         </div>
       </div>
       <div class="footer-bottom">
         <span class="mono">© <span class="js-year">2026</span> Terminal Interface Studio</span>
-        <span class="mono">Tous droits réservés</span>
+        <span class="mono">
+          <span class="lang-fr">Tous droits réservés</span>
+          <span class="lang-en">All rights reserved</span>
+        </span>
       </div>
     </div>
   </footer>

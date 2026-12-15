@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://valoux-sec.github.io/terminal-interface-studio/index.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://valoux-sec.github.io/terminal-interface-studio/index.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://valoux-sec.github.io/terminal-interface-studio/index.html?lang=en"/>
+  </url>
+  <url>
+    <loc>https://valoux-sec.github.io/terminal-interface-studio/projets/galaxy-siege-renewed.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://valoux-sec.github.io/terminal-interface-studio/projets/galaxy-siege-renewed.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://valoux-sec.github.io/terminal-interface-studio/projets/galaxy-siege-renewed.html?lang=en"/>
+  </url>
+  <url>
+    <loc>https://valoux-sec.github.io/terminal-interface-studio/projets/solarmax-renewed.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://valoux-sec.github.io/terminal-interface-studio/projets/solarmax-renewed.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://valoux-sec.github.io/terminal-interface-studio/projets/solarmax-renewed.html?lang=en"/>
+  </url>
+  <url>
+    <loc>https://valoux-sec.github.io/terminal-interface-studio/confidentialite.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://valoux-sec.github.io/terminal-interface-studio/confidentialite.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://valoux-sec.github.io/terminal-interface-studio/confidentialite.html?lang=en"/>
+  </url>
+  <url>
+    <loc>https://valoux-sec.github.io/terminal-interface-studio/mentions-legales.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://valoux-sec.github.io/terminal-interface-studio/mentions-legales.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://valoux-sec.github.io/terminal-interface-studio/mentions-legales.html?lang=en"/>
+  </url>
+  <url>
+    <loc>https://valoux-sec.github.io/terminal-interface-studio/conditions-generales.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://valoux-sec.github.io/terminal-interface-studio/conditions-generales.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://valoux-sec.github.io/terminal-interface-studio/conditions-generales.html?lang=en"/>
+  </url>
+</urlset>

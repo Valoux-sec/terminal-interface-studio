@@ -1,12 +1,25 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="fr" data-lang="fr">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Galaxy Siege Renewed — Terminal Interface Studio</title>
-  <meta name="description" content="Galaxy Siege Renewed : shooter spatial arcade avec vagues d'ennemis, armes évolutives et arènes générées. En développement chez Terminal Interface Studio.">
+  <title>Galaxy Siege Renewed, Terminal Interface Studio</title>
+  <meta name="description" content="Galaxy Siege Renewed : shooter spatial arcade avec vagues d'ennemis, armes évolutives et arènes générées. En développement sur Android et PC.">
   <meta name="theme-color" content="#090909">
+  <link rel="alternate" hreflang="fr" href="projets/galaxy-siege-renewed.html">
+  <link rel="alternate" hreflang="en" href="projets/galaxy-siege-renewed.html?lang=en">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23090909'/%3E%3Crect x='6' y='6' width='20' height='20' rx='2' fill='none' stroke='%23B5FF6D' stroke-width='2.5'/%3E%3Crect x='13' y='13' width='6' height='6' fill='%23B5FF6D'/%3E%3C/svg%3E">
+  <script>
+    (function () {
+      try {
+        var q = new URLSearchParams(location.search).get('lang');
+        var s = localStorage.getItem('tis-lang');
+        var l = q || s || ((navigator.language || '').toLowerCase().indexOf('en') === 0 ? 'en' : 'fr');
+        document.documentElement.setAttribute('lang', l);
+        document.documentElement.setAttribute('data-lang', l);
+      } catch (e) {}
+    })();
+  </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -14,21 +27,27 @@
 </head>
 <body>
 
-  <a class="skip-link" href="#main">Aller au contenu</a>
+  <a class="skip-link" href="#main"><span class="lang-fr">Aller au contenu</span><span class="lang-en">Skip to content</span></a>
 
   <header class="site-header" id="site-header">
     <div class="header-inner">
-      <a class="brand" href="../index.html" aria-label="Terminal Interface Studio — accueil">
+      <a class="brand" href="../index.html" aria-label="Terminal Interface Studio">
         <span class="brand-mark" aria-hidden="true"></span>
         TERMINAL INTERFACE STUDIO
       </a>
       <nav class="nav" aria-label="Navigation principale">
-        <a href="../index.html#projects">Projets</a>
-        <a href="../index.html#studio">Studio</a>
-        <a href="../index.html#contact">Contact</a>
+        <a href="../index.html#projects"><span class="lang-fr">Projets</span><span class="lang-en">Projects</span></a>
+        <a href="../index.html#studio"><span class="lang-fr">Studio</span><span class="lang-en">Studio</span></a>
+        <a href="../index.html#contact"><span class="lang-fr">Contact</span><span class="lang-en">Contact</span></a>
       </nav>
+      <div class="lang-switch" role="group" aria-label="Langue / Language">
+        <button type="button" class="lang-btn" data-lang-set="fr" aria-pressed="true">FR</button>
+        <span class="lang-sep" aria-hidden="true">/</span>
+        <button type="button" class="lang-btn" data-lang-set="en" aria-pressed="false">EN</button>
+      </div>
       <a class="header-cta" href="mailto:contact@terminal-interface.studio">
-        Nous contacter <span class="arrow" aria-hidden="true">→</span>
+        <span class="lang-fr">Nous contacter</span><span class="lang-en">Contact us</span>
+        <span class="arrow" aria-hidden="true">→</span>
       </a>
       <button class="nav-toggle" aria-expanded="false" aria-controls="nav-panel" aria-label="Menu">
         <span></span><span></span><span></span>
@@ -36,10 +55,21 @@
     </div>
     <nav class="nav-panel" id="nav-panel" aria-label="Navigation mobile">
       <ul>
-        <li><a href="../index.html#projects">Projets</a></li>
-        <li><a href="../index.html#studio">Studio</a></li>
-        <li><a href="../index.html#contact">Contact</a></li>
-        <li><a href="mailto:contact@terminal-interface.studio">Nous contacter</a></li>
+        <li><a href="../index.html#projects"><span class="lang-fr">Projets</span><span class="lang-en">Projects</span></a></li>
+        <li><a href="../index.html#studio"><span class="lang-fr">Studio</span><span class="lang-en">Studio</span></a></li>
+        <li><a href="../index.html#contact"><span class="lang-fr">Contact</span><span class="lang-en">Contact</span></a></li>
+        <li>
+          <a href="mailto:contact@terminal-interface.studio">
+            <span class="lang-fr">Nous contacter</span><span class="lang-en">Contact us</span>
+          </a>
+        </li>
+        <li>
+          <div class="lang-switch" role="group" aria-label="Langue / Language">
+            <button type="button" class="lang-btn" data-lang-set="fr" aria-pressed="true">FR</button>
+            <span class="lang-sep" aria-hidden="true">/</span>
+            <button type="button" class="lang-btn" data-lang-set="en" aria-pressed="false">EN</button>
+          </div>
+        </li>
       </ul>
     </nav>
   </header>
@@ -48,24 +78,29 @@
     <article>
       <section class="project-hero">
         <div class="container">
-          <a class="back-link" href="../index.html#projects"><span class="arrow" aria-hidden="true">←</span> Projets</a>
-          <p class="eyebrow eyebrow-spaced">PRJ-01 — En développement</p>
+          <a class="back-link" href="../index.html#projects"><span class="arrow" aria-hidden="true">←</span>
+            <span class="lang-fr">Projets</span><span class="lang-en">Projects</span>
+          </a>
+          <p class="eyebrow eyebrow-spaced">
+            <span class="lang-fr">PRJ-01 / EN DÉVELOPPEMENT</span>
+            <span class="lang-en">PRJ-01 / IN DEVELOPMENT</span>
+          </p>
           <h1 class="project-title">Galaxy Siege Renewed</h1>
           <p class="project-lead">
-            Un shooter spatial arcade remis au goût du jour : vagues d'ennemis,
-            armes évolutives et arènes générées. Rapide, lisible, exigeant.
+            <span class="lang-fr">Un shooter spatial arcade remis au goût du jour : vagues d'ennemis, armes évolutives et arènes générées. Rapide, lisible, exigeant.</span>
+            <span class="lang-en">An arcade space shooter rebuilt for today: enemy waves, evolving weapons and generated arenas. Fast, readable, demanding.</span>
           </p>
           <dl class="project-meta">
             <div>
-              <dt class="mono">Statut</dt>
-              <dd>En développement</dd>
+              <dt class="mono"><span class="lang-fr">Statut</span><span class="lang-en">Status</span></dt>
+              <dd><span class="lang-fr">En développement</span><span class="lang-en">In development</span></dd>
             </div>
             <div>
-              <dt class="mono">Plateformes</dt>
+              <dt class="mono"><span class="lang-fr">Plateformes</span><span class="lang-en">Platforms</span></dt>
               <dd>Android · PC</dd>
             </div>
             <div>
-              <dt class="mono">Sortie prévue</dt>
+              <dt class="mono"><span class="lang-fr">Sortie prévue</span><span class="lang-en">Planned release</span></dt>
               <dd>2027</dd>
             </div>
           </dl>
@@ -74,51 +109,69 @@
 
       <div class="container">
         <div class="project-cover reveal">
-          <img src="../assets/img/galaxy-siege-renewed.svg" alt="Vaisseau d'assaut en orbite autour d'une planète obscure" width="1600" height="900">
+          <img src="../assets/img/galaxy-siege-renewed.svg" alt="Assault ship orbiting a dark planet" width="1600" height="900">
         </div>
       </div>
 
       <section class="section">
         <div class="container">
           <div class="project-body reveal">
-            <h2>Le jeu</h2>
+            <h2><span class="lang-fr">Le jeu</span><span class="lang-en">The game</span></h2>
             <p>
-              Galaxy Siege Renewed est la réédition d'un shooter spatial de la première
-              heure de notre catalogue. Nous en avons conservé le cœur — des vagues
-              denses, un vaisseau qui répond au doigt, des arènes fermées — et
-              reconstruit tout le reste sur notre moteur actuel.
+              <span class="lang-fr">Galaxy Siege Renewed est la réédition d'un shooter spatial de la première heure de notre catalogue. Nous en avons conservé le cœur, à savoir des vagues denses, un vaisseau qui répond au doigt et des arènes fermées, puis reconstruit tout le reste sur notre moteur actuel.</span>
+              <span class="lang-en">Galaxy Siege Renewed is a renewed edition of one of our earliest space shooters. We kept its core: dense waves, a ship that answers to your thumb, closed arenas. Everything else was rebuilt on our current engine.</span>
             </p>
             <p>
-              Chaque run dure entre dix et quinze minutes. À chaque manche, le jeu
-              propose une évolution d'arme et modifie l'arène : une plateforme qui
-              s'effondre, un champ d'astéroïdes qui dérive, un siège qui se referme.
-              Une partie ne se rejoue jamais deux fois de la même manière.
+              <span class="lang-fr">Chaque partie dure entre dix et quinze minutes. À chaque manche, le jeu propose une évolution d'arme et modifie l'arène : une plateforme qui s'effondre, un champ d'astéroïdes qui dérive, un siège qui se referme. Une run ne se rejoue jamais deux fois de la même manière.</span>
+              <span class="lang-en">Every run lasts ten to fifteen minutes. Each stage offers a weapon evolution and reshapes the arena: a platform collapsing, an asteroid field drifting, a siege closing in. No two runs play the same way.</span>
             </p>
 
-            <h2>Points clés</h2>
+            <h2><span class="lang-fr">Points clés</span><span class="lang-en">Key features</span></h2>
             <ul>
-              <li>Vagues générées procéduralement et cinq arènes au design fixe.</li>
-              <li>Armes évolutives : chaque arme possède une branche de modifications.</li>
-              <li>Mode défi quotidien avec graine partagée et classement en ligne.</li>
-              <li>Compatibilité manette complète, dès le menu.</li>
+              <li>
+                <span class="lang-fr">Vagues générées procéduralement et cinq arènes au design fixe.</span>
+                <span class="lang-en">Procedurally generated waves across five handcrafted arenas.</span>
+              </li>
+              <li>
+                <span class="lang-fr">Armes évolutives : chaque arme possède une branche de modifications.</span>
+                <span class="lang-en">Evolving weapons: every weapon has its own upgrade branch.</span>
+              </li>
+              <li>
+                <span class="lang-fr">Mode défi quotidien avec graine partagée et classement en ligne.</span>
+                <span class="lang-en">Daily challenge with a shared seed and online leaderboard.</span>
+              </li>
+              <li>
+                <span class="lang-fr">Compatibilité manette complète, dès le menu.</span>
+                <span class="lang-en">Full gamepad support, from the menu onward.</span>
+              </li>
             </ul>
 
-            <h2>État d'avancement</h2>
+            <h2><span class="lang-fr">État d'avancement</span><span class="lang-en">Development status</span></h2>
             <p>
-              Le projet est en développement actif. La boucle de gameplay principale
-              est verrouillée ; nous travaillons actuellement sur le contenu de
-              fin de partie et l'équilibrage des armes. Une démo publique est
-              prévue avant la sortie.
+              <span class="lang-fr">Le projet est en développement actif. La boucle de gameplay principale est verrouillée ; nous travaillons actuellement sur le contenu de fin de partie et l'équilibrage des armes. Une démo publique est prévue avant la sortie.</span>
+              <span class="lang-en">The project is in active development. The core gameplay loop is locked; we are currently working on end-game content and weapon balancing. A public demo is planned before launch.</span>
             </p>
             <p>
-              La distribution se fera en direct, sur PC et Android.
-              Aucune sortie Steam n'est prévue pour le moment.
+              <span class="lang-fr">La distribution se fera en direct, sur PC et Android. Aucune sortie Steam n'est prévue pour le moment.</span>
+              <span class="lang-en">Distribution will be direct, on PC and Android. No Steam release is planned at this time.</span>
             </p>
 
             <div class="project-cta">
-              <a class="btn btn-primary" href="mailto:contact@terminal-interface.studio?subject=Galaxy%20Siege%20Renewed">Demander une démo <span class="arrow" aria-hidden="true">→</span></a>
-              <a class="btn btn-ghost" href="../index.html#contact">Contacter le studio</a>
+              <a class="btn btn-primary" href="mailto:contact@terminal-interface.studio?subject=Galaxy%20Siege%20Renewed">
+                <span class="lang-fr">Demander une démo</span><span class="lang-en">Request a demo</span>
+                <span class="arrow" aria-hidden="true">→</span>
+              </a>
+              <a class="btn btn-ghost" href="../index.html#contact">
+                <span class="lang-fr">Contacter le studio</span><span class="lang-en">Contact the studio</span>
+              </a>
             </div>
+
+            <nav class="project-nav" aria-label="Autre projet">
+              <a href="solarmax-renewed.html" class="next">
+                <span class="mono"><span class="lang-fr">Projet suivant</span><span class="lang-en">Next project</span></span>
+                <strong>Solarmax Renewed</strong>
+              </a>
+            </nav>
           </div>
         </div>
       </section>
@@ -133,30 +186,36 @@
             <span class="brand-mark" aria-hidden="true"></span>
             TERMINAL INTERFACE STUDIO
           </a>
-          <p>Independent game development. Building immersive digital experiences.</p>
-          <span class="mono">France — Remote</span>
+          <p>Independent game development.<br>Building immersive digital experiences.</p>
+          <span class="mono">France · Remote</span>
         </div>
         <div class="footer-col">
           <h3 class="mono">Studio</h3>
           <ul>
-            <li><a href="../index.html">Accueil</a></li>
-            <li><a href="../index.html#projects">Projets</a></li>
-            <li><a href="../index.html#studio">Studio</a></li>
-            <li><a href="../index.html#contact">Contact</a></li>
+            <li><a href="../index.html"><span class="lang-fr">Accueil</span><span class="lang-en">Home</span></a></li>
+            <li><a href="../index.html#projects"><span class="lang-fr">Projets</span><span class="lang-en">Projects</span></a></li>
+            <li><a href="../index.html#studio"><span class="lang-fr">Studio</span><span class="lang-en">Studio</span></a></li>
+            <li><a href="../index.html#contact"><span class="lang-fr">Contact</span><span class="lang-en">Contact</span></a></li>
           </ul>
         </div>
         <div class="footer-col">
-          <h3 class="mono">Légal</h3>
+          <h3 class="mono">
+            <span class="lang-fr">Légal</span>
+            <span class="lang-en">Legal</span>
+          </h3>
           <ul>
-            <li><a href="../confidentialite.html">Confidentialité</a></li>
-            <li><a href="../mentions-legales.html">Mentions légales</a></li>
-            <li><a href="../conditions-generales.html">CGU</a></li>
+            <li><a href="../confidentialite.html"><span class="lang-fr">Confidentialité</span><span class="lang-en">Privacy</span></a></li>
+            <li><a href="../mentions-legales.html"><span class="lang-fr">Mentions légales</span><span class="lang-en">Legal notice</span></a></li>
+            <li><a href="../conditions-generales.html"><span class="lang-fr">CGU</span><span class="lang-en">Terms</span></a></li>
           </ul>
         </div>
       </div>
       <div class="footer-bottom">
         <span class="mono">© <span class="js-year">2026</span> Terminal Interface Studio</span>
-        <span class="mono">Tous droits réservés</span>
+        <span class="mono">
+          <span class="lang-fr">Tous droits réservés</span>
+          <span class="lang-en">All rights reserved</span>
+        </span>
       </div>
     </div>
   </footer>

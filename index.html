@@ -1,16 +1,31 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="fr" data-lang="fr">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Terminal Interface Studio — Independent game development</title>
-  <meta name="description" content="Terminal Interface Studio est un studio indépendant de jeu vidéo. Galaxy Siege Renewed et Solarmax Renewed sont actuellement en développement.">
+  <title>Terminal Interface Studio, independent game development</title>
+  <meta name="description" content="Terminal Interface Studio, studio indépendant de jeu vidéo. Galaxy Siege Renewed et Solarmax Renewed sont en développement sur Android et PC.">
   <meta name="theme-color" content="#090909">
   <meta property="og:title" content="Terminal Interface Studio">
   <meta property="og:description" content="Independent game development. Building immersive digital experiences.">
   <meta property="og:type" content="website">
   <meta property="og:image" content="assets/img/galaxy-siege-renewed.svg">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:locale:alternate" content="en_US">
+  <link rel="alternate" hreflang="fr" href="index.html">
+  <link rel="alternate" hreflang="en" href="index.html?lang=en">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23090909'/%3E%3Crect x='6' y='6' width='20' height='20' rx='2' fill='none' stroke='%23B5FF6D' stroke-width='2.5'/%3E%3Crect x='13' y='13' width='6' height='6' fill='%23B5FF6D'/%3E%3C/svg%3E">
+  <script>
+    (function () {
+      try {
+        var q = new URLSearchParams(location.search).get('lang');
+        var s = localStorage.getItem('tis-lang');
+        var l = q || s || ((navigator.language || '').toLowerCase().indexOf('en') === 0 ? 'en' : 'fr');
+        document.documentElement.setAttribute('lang', l);
+        document.documentElement.setAttribute('data-lang', l);
+      } catch (e) {}
+    })();
+  </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -18,23 +33,30 @@
 </head>
 <body>
 
-  <a class="skip-link" href="#main">Aller au contenu</a>
+  <a class="skip-link" href="#main"><span class="lang-fr">Aller au contenu</span><span class="lang-en">Skip to content</span></a>
 
   <header class="site-header" id="site-header">
     <div class="header-inner">
-      <a class="brand" href="index.html" aria-label="Terminal Interface Studio — accueil">
+      <a class="brand" href="index.html" aria-label="Terminal Interface Studio">
         <span class="brand-mark" aria-hidden="true"></span>
         TERMINAL INTERFACE STUDIO
       </a>
 
       <nav class="nav" aria-label="Navigation principale">
-        <a href="index.html#projects">Projets</a>
-        <a href="index.html#studio">Studio</a>
-        <a href="index.html#contact">Contact</a>
+        <a href="index.html#projects"><span class="lang-fr">Projets</span><span class="lang-en">Projects</span></a>
+        <a href="index.html#studio"><span class="lang-fr">Studio</span><span class="lang-en">Studio</span></a>
+        <a href="index.html#contact"><span class="lang-fr">Contact</span><span class="lang-en">Contact</span></a>
       </nav>
 
+      <div class="lang-switch" role="group" aria-label="Langue / Language">
+        <button type="button" class="lang-btn" data-lang-set="fr" aria-pressed="true">FR</button>
+        <span class="lang-sep" aria-hidden="true">/</span>
+        <button type="button" class="lang-btn" data-lang-set="en" aria-pressed="false">EN</button>
+      </div>
+
       <a class="header-cta" href="mailto:contact@terminal-interface.studio">
-        Nous contacter <span class="arrow" aria-hidden="true">→</span>
+        <span class="lang-fr">Nous contacter</span><span class="lang-en">Contact us</span>
+        <span class="arrow" aria-hidden="true">→</span>
       </a>
 
       <button class="nav-toggle" aria-expanded="false" aria-controls="nav-panel" aria-label="Menu">
@@ -44,10 +66,21 @@
 
     <nav class="nav-panel" id="nav-panel" aria-label="Navigation mobile">
       <ul>
-        <li><a href="index.html#projects">Projets</a></li>
-        <li><a href="index.html#studio">Studio</a></li>
-        <li><a href="index.html#contact">Contact</a></li>
-        <li><a href="mailto:contact@terminal-interface.studio">Nous contacter</a></li>
+        <li><a href="index.html#projects"><span class="lang-fr">Projets</span><span class="lang-en">Projects</span></a></li>
+        <li><a href="index.html#studio"><span class="lang-fr">Studio</span><span class="lang-en">Studio</span></a></li>
+        <li><a href="index.html#contact"><span class="lang-fr">Contact</span><span class="lang-en">Contact</span></a></li>
+        <li>
+          <a href="mailto:contact@terminal-interface.studio">
+            <span class="lang-fr">Nous contacter</span><span class="lang-en">Contact us</span>
+          </a>
+        </li>
+        <li class="lang-panel-mobile">
+          <div class="lang-switch" role="group" aria-label="Langue / Language">
+            <button type="button" class="lang-btn" data-lang-set="fr" aria-pressed="true">FR</button>
+            <span class="lang-sep" aria-hidden="true">/</span>
+            <button type="button" class="lang-btn" data-lang-set="en" aria-pressed="false">EN</button>
+          </div>
+        </li>
       </ul>
     </nav>
   </header>
@@ -58,21 +91,35 @@
     <section class="hero">
       <div class="container">
         <div class="hero-inner">
-          <p class="eyebrow">Studio indépendant — Jeu vidéo</p>
+          <p class="eyebrow">
+            <span class="lang-fr">Studio indépendant, jeu vidéo</span>
+            <span class="lang-en">Independent game studio</span>
+          </p>
           <h1 class="hero-title">TERMINAL INTERFACE STUDIO<span class="accent">.</span></h1>
           <p class="hero-lead">Independent game development.<br>Building immersive digital experiences.</p>
           <p class="hero-desc">
-            Nous concevons des jeux vidéo exigeants, pensés comme des instruments :
-            précis, lisibles, durables. Deux titres sont actuellement en développement.
+            <span class="lang-fr">Nous concevons des jeux vidéo exigeants, pensés comme des instruments : précis, lisibles, durables. Deux titres sont actuellement en développement sur Android et PC.</span>
+            <span class="lang-en">We build demanding games, designed like instruments: precise, readable, durable. Two titles are currently in development for Android and PC.</span>
           </p>
           <div class="hero-actions">
-            <a class="btn btn-primary" href="#projects">Voir les projets <span class="arrow" aria-hidden="true">→</span></a>
-            <a class="btn btn-ghost" href="#contact">Nous contacter</a>
+            <a class="btn btn-primary" href="#projects">
+              <span class="lang-fr">Voir les projets</span><span class="lang-en">View projects</span>
+              <span class="arrow" aria-hidden="true">→</span>
+            </a>
+            <a class="btn btn-ghost" href="#contact">
+              <span class="lang-fr">Nous contacter</span><span class="lang-en">Contact us</span>
+            </a>
           </div>
           <div class="hero-meta mono">
-            <span>France — Remote</span>
-            <span>Depuis 2021</span>
-            <span>2 titres en développement</span>
+            <span>France · Remote</span>
+            <span>
+              <span class="lang-fr">Depuis 2021</span>
+              <span class="lang-en">Since 2021</span>
+            </span>
+            <span>
+              <span class="lang-fr">2 titres en développement</span>
+              <span class="lang-en">2 titles in development</span>
+            </span>
           </div>
         </div>
       </div>
@@ -82,28 +129,37 @@
     <section class="section section-bordered" id="projects">
       <div class="container">
         <div class="section-head reveal">
-          <p class="eyebrow">01 — Projets</p>
-          <h2 class="section-title">Des expériences taillées pour durer.</h2>
+          <p class="eyebrow">
+            <span class="lang-fr">01 / PROJETS</span>
+            <span class="lang-en">01 / PROJECTS</span>
+          </p>
+          <h2 class="section-title">
+            <span class="lang-fr">Des expériences taillées pour durer.</span>
+            <span class="lang-en">Experiences built to last.</span>
+          </h2>
           <p class="section-lead">
-            Deux titres en développement actif, conçus en interne avec notre moteur propriétaire.
-            Chaque projet est mené comme un produit fini, pas comme une démo.
+            <span class="lang-fr">Deux titres en développement actif, conçus en interne avec notre moteur propriétaire. Chaque projet est mené comme un produit fini, pas comme une démo.</span>
+            <span class="lang-en">Two titles in active development, built in-house with our own engine. Each project is treated as a finished product, not a demo.</span>
           </p>
         </div>
 
         <div class="projects-grid">
           <article class="card reveal">
             <div class="card-media">
-              <img src="assets/img/galaxy-siege-renewed.svg" alt="Vaisseau d'assaut en orbite autour d'une planète obscure — Galaxy Siege Renewed" width="1600" height="900" loading="lazy">
+              <img src="assets/img/galaxy-siege-renewed.svg" alt="Assault ship orbiting a dark planet, Galaxy Siege Renewed" width="1600" height="900" loading="lazy">
             </div>
             <div class="card-body">
               <p class="mono">PRJ-01</p>
               <h3 class="card-title">Galaxy Siege Renewed</h3>
               <p class="card-desc">
-                Un shooter spatial arcade remis au goût du jour : vagues d'ennemis,
-                armes évolutives et arènes générées. Rapide, lisible, exigeant.
+                <span class="lang-fr">Un shooter spatial arcade remis au goût du jour : vagues d'ennemis, armes évolutives et arènes générées. Rapide, lisible, exigeant.</span>
+                <span class="lang-en">An arcade space shooter rebuilt for today: enemy waves, evolving weapons and generated arenas. Fast, readable, demanding.</span>
               </p>
               <div class="card-meta">
-                <span class="badge"><span class="dot" aria-hidden="true"></span>In development</span>
+                <span class="badge"><span class="dot" aria-hidden="true"></span>
+                  <span class="lang-fr">En développement</span>
+                  <span class="lang-en">In development</span>
+                </span>
                 <span class="mono">Android · PC</span>
               </div>
               <a class="btn btn-ghost btn-sm" href="projets/galaxy-siege-renewed.html">View project <span class="arrow" aria-hidden="true">→</span></a>
@@ -112,17 +168,20 @@
 
           <article class="card reveal" data-delay="1">
             <div class="card-media">
-              <img src="assets/img/solarmax-renewed.svg" alt="Un soleil mourant éclairant une planète et un satellite — Solarmax Renewed" width="1600" height="900" loading="lazy">
+              <img src="assets/img/solarmax-renewed.svg" alt="A dying sun lighting a planet and a satellite, Solarmax Renewed" width="1600" height="900" loading="lazy">
             </div>
             <div class="card-body">
               <p class="mono">PRJ-02</p>
               <h3 class="card-title">Solarmax Renewed</h3>
               <p class="card-desc">
-                Un jeu de stratégie en temps réel autour d'un soleil mourant.
-                Gérez l'énergie, orchestrez vos flottes, survivez aux tempêtes solaires.
+                <span class="lang-fr">Un jeu de stratégie en temps réel autour d'un soleil mourant. Gérez l'énergie, orchestrez vos flottes, survivez aux tempêtes solaires.</span>
+                <span class="lang-en">A real-time strategy game around a dying sun. Manage energy, command your fleets, survive the solar storms.</span>
               </p>
               <div class="card-meta">
-                <span class="badge"><span class="dot" aria-hidden="true"></span>Prototype</span>
+                <span class="badge"><span class="dot" aria-hidden="true"></span>
+                  <span class="lang-fr">Prototype</span>
+                  <span class="lang-en">Prototype</span>
+                </span>
                 <span class="mono">Android · PC</span>
               </div>
               <a class="btn btn-ghost btn-sm" href="projets/solarmax-renewed.html">View project <span class="arrow" aria-hidden="true">→</span></a>
@@ -137,32 +196,47 @@
       <div class="container">
         <div class="studio-grid">
           <div class="reveal">
-            <p class="eyebrow">02 — Studio</p>
-            <h2 class="section-title">Moins, mais mieux.</h2>
+            <p class="eyebrow">
+              <span class="lang-fr">02 / STUDIO</span>
+              <span class="lang-en">02 / STUDIO</span>
+            </p>
+            <h2 class="section-title">
+              <span class="lang-fr">Moins, mais mieux.</span>
+              <span class="lang-en">Less, but better.</span>
+            </h2>
           </div>
           <div class="studio-copy reveal" data-delay="1">
             <p>
-              <strong>Terminal Interface Studio</strong> est un studio indépendant français.
-              Nous développons nos jeux en petites équipes, avec des cycles longs
-              et des itérations courtes.
+              <strong>
+                <span class="lang-fr">Terminal Interface Studio est un studio indépendant français. Nous développons nos jeux en petites équipes, avec des cycles longs et des itérations courtes.</span>
+                <span class="lang-en">Terminal Interface Studio is an independent French studio. We develop our games in small teams, with long cycles and short iterations.</span>
+              </strong>
             </p>
             <p>
-              Notre méthode tient en trois mots : clarté, précision, constance.
-              Chaque système se lit en une seconde, chaque animation sert le gameplay,
-              chaque détail est assumé. Nous préférons deux jeux excellents à dix jeux corrects.
+              <span class="lang-fr">Notre méthode tient en trois mots : clarté, précision, constance. Chaque système se lit en une seconde, chaque animation sert le gameplay, chaque détail est assumé. Nous préférons deux jeux excellents à dix jeux corrects.</span>
+              <span class="lang-en">Our method comes down to three words: clarity, precision, consistency. Every system reads in one second, every animation serves the game, every detail is deliberate. We prefer two excellent games over ten decent ones.</span>
             </p>
             <div class="stats">
               <div>
                 <div class="stat-value">2021</div>
-                <div class="stat-label mono">Fondation</div>
+                <div class="stat-label mono">
+                  <span class="lang-fr">Fondation</span>
+                  <span class="lang-en">Founded</span>
+                </div>
               </div>
               <div>
                 <div class="stat-value">02</div>
-                <div class="stat-label mono">Titres en développement</div>
+                <div class="stat-label mono">
+                  <span class="lang-fr">Titres en développement</span>
+                  <span class="lang-en">Titles in development</span>
+                </div>
               </div>
               <div>
                 <div class="stat-value">100%</div>
-                <div class="stat-label mono">Indépendant</div>
+                <div class="stat-label mono">
+                  <span class="lang-fr">Indépendant</span>
+                  <span class="lang-en">Independent</span>
+                </div>
               </div>
             </div>
           </div>
@@ -174,16 +248,25 @@
     <section class="section contact" id="contact">
       <div class="container">
         <div class="contact-inner reveal">
-          <p class="eyebrow">03 — Contact</p>
-          <h2 class="contact-title">Parlons-en.</h2>
+          <p class="eyebrow">
+            <span class="lang-fr">03 / CONTACT</span>
+            <span class="lang-en">03 / CONTACT</span>
+          </p>
+          <h2 class="contact-title">
+            <span class="lang-fr">Parlons-en.</span>
+            <span class="lang-en">Let's talk.</span>
+          </h2>
           <p class="contact-lead">
-            Presse, partenariats, questions techniques — nous répondons
-            sous 48 heures ouvrées.
+            <span class="lang-fr">Presse, partenariats, questions techniques, nous répondons sous 48 heures ouvrées.</span>
+            <span class="lang-en">Press, partnerships, technical questions, we reply within two business days.</span>
           </p>
           <div class="contact-mail">
             <a class="btn btn-primary" href="mailto:contact@terminal-interface.studio">contact@terminal-interface.studio</a>
           </div>
-          <p class="contact-note mono">Réponse sous 48 h ouvrées</p>
+          <p class="contact-note mono">
+            <span class="lang-fr">Réponse sous 48 h ouvrées</span>
+            <span class="lang-en">Reply within 2 business days</span>
+          </p>
         </div>
       </div>
     </section>
@@ -198,30 +281,36 @@
             <span class="brand-mark" aria-hidden="true"></span>
             TERMINAL INTERFACE STUDIO
           </a>
-          <p>Independent game development. Building immersive digital experiences.</p>
-          <span class="mono">France — Remote</span>
+          <p>Independent game development.<br>Building immersive digital experiences.</p>
+          <span class="mono">France · Remote</span>
         </div>
         <div class="footer-col">
           <h3 class="mono">Studio</h3>
           <ul>
-            <li><a href="index.html">Accueil</a></li>
-            <li><a href="index.html#projects">Projets</a></li>
-            <li><a href="index.html#studio">Studio</a></li>
-            <li><a href="index.html#contact">Contact</a></li>
+            <li><a href="index.html"><span class="lang-fr">Accueil</span><span class="lang-en">Home</span></a></li>
+            <li><a href="index.html#projects"><span class="lang-fr">Projets</span><span class="lang-en">Projects</span></a></li>
+            <li><a href="index.html#studio"><span class="lang-fr">Studio</span><span class="lang-en">Studio</span></a></li>
+            <li><a href="index.html#contact"><span class="lang-fr">Contact</span><span class="lang-en">Contact</span></a></li>
           </ul>
         </div>
         <div class="footer-col">
-          <h3 class="mono">Légal</h3>
+          <h3 class="mono">
+            <span class="lang-fr">Légal</span>
+            <span class="lang-en">Legal</span>
+          </h3>
           <ul>
-            <li><a href="confidentialite.html">Confidentialité</a></li>
-            <li><a href="mentions-legales.html">Mentions légales</a></li>
-            <li><a href="conditions-generales.html">CGU</a></li>
+            <li><a href="confidentialite.html"><span class="lang-fr">Confidentialité</span><span class="lang-en">Privacy</span></a></li>
+            <li><a href="mentions-legales.html"><span class="lang-fr">Mentions légales</span><span class="lang-en">Legal notice</span></a></li>
+            <li><a href="conditions-generales.html"><span class="lang-fr">CGU</span><span class="lang-en">Terms</span></a></li>
           </ul>
         </div>
       </div>
       <div class="footer-bottom">
         <span class="mono">© <span class="js-year">2026</span> Terminal Interface Studio</span>
-        <span class="mono">Tous droits réservés</span>
+        <span class="mono">
+          <span class="lang-fr">Tous droits réservés</span>
+          <span class="lang-en">All rights reserved</span>
+        </span>
       </div>
     </div>
   </footer>

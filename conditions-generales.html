@@ -1,12 +1,25 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="fr" data-lang="fr">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Conditions générales d'utilisation — Terminal Interface Studio</title>
-  <meta name="description" content="Conditions générales d'utilisation du site de Terminal Interface Studio.">
+  <title>Conditions générales d'utilisation, Terminal Interface Studio</title>
+  <meta name="description" content="Conditions générales d'utilisation du site et des applications de Terminal Interface Studio.">
   <meta name="theme-color" content="#090909">
+  <link rel="alternate" hreflang="fr" href="conditions-generales.html">
+  <link rel="alternate" hreflang="en" href="conditions-generales.html?lang=en">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23090909'/%3E%3Crect x='6' y='6' width='20' height='20' rx='2' fill='none' stroke='%23B5FF6D' stroke-width='2.5'/%3E%3Crect x='13' y='13' width='6' height='6' fill='%23B5FF6D'/%3E%3C/svg%3E">
+  <script>
+    (function () {
+      try {
+        var q = new URLSearchParams(location.search).get('lang');
+        var s = localStorage.getItem('tis-lang');
+        var l = q || s || ((navigator.language || '').toLowerCase().indexOf('en') === 0 ? 'en' : 'fr');
+        document.documentElement.setAttribute('lang', l);
+        document.documentElement.setAttribute('data-lang', l);
+      } catch (e) {}
+    })();
+  </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -14,21 +27,27 @@
 </head>
 <body>
 
-  <a class="skip-link" href="#main">Aller au contenu</a>
+  <a class="skip-link" href="#main"><span class="lang-fr">Aller au contenu</span><span class="lang-en">Skip to content</span></a>
 
   <header class="site-header" id="site-header">
     <div class="header-inner">
-      <a class="brand" href="index.html" aria-label="Terminal Interface Studio — accueil">
+      <a class="brand" href="index.html" aria-label="Terminal Interface Studio">
         <span class="brand-mark" aria-hidden="true"></span>
         TERMINAL INTERFACE STUDIO
       </a>
       <nav class="nav" aria-label="Navigation principale">
-        <a href="index.html#projects">Projets</a>
-        <a href="index.html#studio">Studio</a>
-        <a href="index.html#contact">Contact</a>
+        <a href="index.html#projects"><span class="lang-fr">Projets</span><span class="lang-en">Projects</span></a>
+        <a href="index.html#studio"><span class="lang-fr">Studio</span><span class="lang-en">Studio</span></a>
+        <a href="index.html#contact"><span class="lang-fr">Contact</span><span class="lang-en">Contact</span></a>
       </nav>
+      <div class="lang-switch" role="group" aria-label="Langue / Language">
+        <button type="button" class="lang-btn" data-lang-set="fr" aria-pressed="true">FR</button>
+        <span class="lang-sep" aria-hidden="true">/</span>
+        <button type="button" class="lang-btn" data-lang-set="en" aria-pressed="false">EN</button>
+      </div>
       <a class="header-cta" href="mailto:contact@terminal-interface.studio">
-        Nous contacter <span class="arrow" aria-hidden="true">→</span>
+        <span class="lang-fr">Nous contacter</span><span class="lang-en">Contact us</span>
+        <span class="arrow" aria-hidden="true">→</span>
       </a>
       <button class="nav-toggle" aria-expanded="false" aria-controls="nav-panel" aria-label="Menu">
         <span></span><span></span><span></span>
@@ -36,10 +55,21 @@
     </div>
     <nav class="nav-panel" id="nav-panel" aria-label="Navigation mobile">
       <ul>
-        <li><a href="index.html#projects">Projets</a></li>
-        <li><a href="index.html#studio">Studio</a></li>
-        <li><a href="index.html#contact">Contact</a></li>
-        <li><a href="mailto:contact@terminal-interface.studio">Nous contacter</a></li>
+        <li><a href="index.html#projects"><span class="lang-fr">Projets</span><span class="lang-en">Projects</span></a></li>
+        <li><a href="index.html#studio"><span class="lang-fr">Studio</span><span class="lang-en">Studio</span></a></li>
+        <li><a href="index.html#contact"><span class="lang-fr">Contact</span><span class="lang-en">Contact</span></a></li>
+        <li>
+          <a href="mailto:contact@terminal-interface.studio">
+            <span class="lang-fr">Nous contacter</span><span class="lang-en">Contact us</span>
+          </a>
+        </li>
+        <li>
+          <div class="lang-switch" role="group" aria-label="Langue / Language">
+            <button type="button" class="lang-btn" data-lang-set="fr" aria-pressed="true">FR</button>
+            <span class="lang-sep" aria-hidden="true">/</span>
+            <button type="button" class="lang-btn" data-lang-set="en" aria-pressed="false">EN</button>
+          </div>
+        </li>
       </ul>
     </nav>
   </header>
@@ -47,87 +77,87 @@
   <main id="main">
     <section class="legal-hero">
       <div class="container">
-        <p class="eyebrow">Document légal — CGU</p>
-        <h1 class="legal-title">Conditions générales d'utilisation</h1>
-        <span class="legal-updated mono">Dernière mise à jour — 01/01/2026</span>
+        <p class="eyebrow">
+          <span class="lang-fr">Document légal, CGU</span>
+          <span class="lang-en">Legal document, terms of service</span>
+        </p>
+        <h1 class="legal-title">
+          <span class="lang-fr">Conditions générales d'utilisation</span>
+          <span class="lang-en">Terms of service</span>
+        </h1>
+        <span class="legal-updated mono">
+          <span class="lang-fr">Dernière mise à jour : 15/12/2026</span>
+          <span class="lang-en">Last updated: December 15, 2026</span>
+        </span>
       </div>
     </section>
 
     <div class="container">
       <div class="legal-layout">
         <nav class="toc" aria-label="Table des matières">
-          <p class="toc-title mono">Sommaire</p>
+          <p class="toc-title mono">
+            <span class="lang-fr">Sommaire</span>
+            <span class="lang-en">Contents</span>
+          </p>
           <ul>
-            <li><a href="#objet">Objet</a></li>
-            <li><a href="#acceptation">Acceptation</a></li>
-            <li><a href="#acces">Accès au site</a></li>
-            <li><a href="#propriete">Propriété intellectuelle</a></li>
-            <li><a href="#disponibilite">Disponibilité</a></li>
-            <li><a href="#responsabilite">Responsabilité</a></li>
-            <li><a href="#droit">Droit applicable</a></li>
-            <li><a href="#modifications">Modifications</a></li>
+            <li><a href="#objet"><span class="lang-fr">Objet</span><span class="lang-en">Purpose</span></a></li>
+            <li><a href="#acceptation"><span class="lang-fr">Acceptation</span><span class="lang-en">Acceptance</span></a></li>
+            <li><a href="#acces"><span class="lang-fr">Accès au site</span><span class="lang-en">Access to the site</span></a></li>
+            <li><a href="#propriete"><span class="lang-fr">Propriété intellectuelle</span><span class="lang-en">Intellectual property</span></a></li>
+            <li><a href="#disponibilite"><span class="lang-fr">Disponibilité</span><span class="lang-en">Availability</span></a></li>
+            <li><a href="#responsabilite"><span class="lang-fr">Responsabilité</span><span class="lang-en">Liability</span></a></li>
+            <li><a href="#droit"><span class="lang-fr">Droit applicable</span><span class="lang-en">Governing law</span></a></li>
+            <li><a href="#modifications"><span class="lang-fr">Modifications</span><span class="lang-en">Changes</span></a></li>
           </ul>
         </nav>
 
         <div class="legal-content prose">
-          <h2 id="objet">1. Objet</h2>
+          <h2 id="objet">1. <span class="lang-fr">Objet</span><span class="lang-en">Purpose</span></h2>
           <p>
-            Les présentes conditions générales d'utilisation (CGU) définissent les
-            règles d'utilisation du site de <strong>Terminal Interface Studio</strong>.
-            En consultant ce site, vous acceptez sans réserve les présentes CGU.
+            <span class="lang-fr">Les présentes conditions générales d'utilisation (CGU) définissent les règles d'utilisation du site de <strong>Terminal Interface Studio</strong>. En consultant ce site, vous acceptez sans réserve les présentes CGU.</span>
+            <span class="lang-en">These terms of service define the rules for using the website of <strong>Terminal Interface Studio</strong>. By browsing this website, you fully accept these terms.</span>
           </p>
 
-          <h2 id="acceptation">2. Acceptation</h2>
+          <h2 id="acceptation">2. <span class="lang-fr">Acceptation</span><span class="lang-en">Acceptance</span></h2>
           <p>
-            L'utilisation du site implique l'acceptation pleine et entière des CGU
-            en vigueur au moment de la consultation. Ces dernières peuvent être
-            consultables à tout moment depuis le pied de page du site.
+            <span class="lang-fr">L'utilisation du site implique l'acceptation pleine et entière des CGU en vigueur au moment de la consultation. Ces dernières peuvent être consultables à tout moment depuis le pied de page du site.</span>
+            <span class="lang-en">Using the website implies full and complete acceptance of the terms in effect at the time of browsing. They can be consulted at any time from the website footer.</span>
           </p>
 
-          <h2 id="acces">3. Accès au site</h2>
+          <h2 id="acces">3. <span class="lang-fr">Accès au site</span><span class="lang-en">Access to the site</span></h2>
           <p>
-            Le site est accessible gratuitement à tout utilisateur disposant d'un
-            accès à Internet. L'utilisateur s'engage à ne pas porter atteinte au
-            bon fonctionnement du site, notamment par des tentatives d'intrusion,
-            de surcharge automatisée ou de détournement de contenu.
+            <span class="lang-fr">Le site est accessible gratuitement à tout utilisateur disposant d'un accès à Internet. L'utilisateur s'engage à ne pas porter atteinte au bon fonctionnement du site, notamment par des tentatives d'intrusion, de surcharge automatisée ou de détournement de contenu.</span>
+            <span class="lang-en">The website is freely accessible to any user with an internet connection. Users agree not to harm the proper operation of the website, in particular through intrusion attempts, automated overload or content misappropriation.</span>
           </p>
 
-          <h2 id="propriete">4. Propriété intellectuelle</h2>
+          <h2 id="propriete">4. <span class="lang-fr">Propriété intellectuelle</span><span class="lang-en">Intellectual property</span></h2>
           <p>
-            Les contenus du site (textes, illustrations, logos, visuels de jeux)
-            sont protégés par le droit d'auteur et restent la propriété de
-            Terminal Interface Studio. Toute exploitation non autorisée,
-            totale ou partielle, est interdite.
+            <span class="lang-fr">Les contenus du site (textes, illustrations, logos, visuels de jeux) sont protégés par le droit d'auteur et restent la propriété de Terminal Interface Studio. Toute exploitation non autorisée, totale ou partielle, est interdite.</span>
+            <span class="lang-en">Website content (text, illustrations, logos, game visuals) is protected by copyright and remains the property of Terminal Interface Studio. Any unauthorized use, in whole or in part, is prohibited.</span>
           </p>
 
-          <h2 id="disponibilite">5. Disponibilité</h2>
+          <h2 id="disponibilite">5. <span class="lang-fr">Disponibilité</span><span class="lang-en">Availability</span></h2>
           <p>
-            Terminal Interface Studio s'efforce de rendre le site accessible en
-            permanence, sans pouvoir en garantir la continuité. Des interruptions
-            pour maintenance, mise à jour ou raisons techniques peuvent survenir
-            sans préavis.
+            <span class="lang-fr">Terminal Interface Studio s'efforce de rendre le site accessible en permanence, sans pouvoir en garantir la continuité. Des interruptions pour maintenance, mise à jour ou raisons techniques peuvent survenir sans préavis.</span>
+            <span class="lang-en">Terminal Interface Studio strives to keep the website accessible at all times, without being able to guarantee continuity. Interruptions for maintenance, updates or technical reasons may occur without notice.</span>
           </p>
 
-          <h2 id="responsabilite">6. Responsabilité</h2>
+          <h2 id="responsabilite">6. <span class="lang-fr">Responsabilité</span><span class="lang-en">Liability</span></h2>
           <p>
-            Les informations publiées le sont à titre indicatif et peuvent évoluer
-            à tout moment, notamment les caractéristiques, dates et statuts des
-            jeux en développement. Terminal Interface Studio ne saurait être tenu
-            responsable d'un préjudice résultant d'une utilisation du site ou de
-            la confiance accordée à ces informations.
+            <span class="lang-fr">Les informations publiées le sont à titre indicatif et peuvent évoluer à tout moment, notamment les caractéristiques, dates et statuts des jeux en développement. Terminal Interface Studio ne saurait être tenu responsable d'un préjudice résultant d'une utilisation du site ou de la confiance accordée à ces informations.</span>
+            <span class="lang-en">Published information is provided for guidance and may change at any time, including the features, dates and status of games in development. Terminal Interface Studio cannot be held liable for any damage resulting from the use of the website or reliance on this information.</span>
           </p>
 
-          <h2 id="droit">7. Droit applicable</h2>
+          <h2 id="droit">7. <span class="lang-fr">Droit applicable</span><span class="lang-en">Governing law</span></h2>
           <p>
-            Les présentes CGU sont soumises au droit français. Tout litige
-            relève de la compétence des tribunaux français.
+            <span class="lang-fr">Les présentes CGU sont soumises au droit français. Tout litige relève de la compétence des tribunaux français.</span>
+            <span class="lang-en">These terms of service are governed by French law. Any dispute falls under the jurisdiction of the French courts.</span>
           </p>
 
-          <h2 id="modifications">8. Modifications</h2>
+          <h2 id="modifications">8. <span class="lang-fr">Modifications</span><span class="lang-en">Changes</span></h2>
           <p>
-            Terminal Interface Studio se réserve le droit de modifier les présentes
-            CGU à tout moment. Les modifications prennent effet dès leur publication
-            sur le site.
+            <span class="lang-fr">Terminal Interface Studio se réserve le droit de modifier les présentes CGU à tout moment. Les modifications prennent effet dès leur publication sur le site.</span>
+            <span class="lang-en">Terminal Interface Studio reserves the right to modify these terms at any time. Changes take effect upon publication on the website.</span>
           </p>
         </div>
       </div>
@@ -142,30 +172,36 @@
             <span class="brand-mark" aria-hidden="true"></span>
             TERMINAL INTERFACE STUDIO
           </a>
-          <p>Independent game development. Building immersive digital experiences.</p>
-          <span class="mono">France — Remote</span>
+          <p>Independent game development.<br>Building immersive digital experiences.</p>
+          <span class="mono">France · Remote</span>
         </div>
         <div class="footer-col">
           <h3 class="mono">Studio</h3>
           <ul>
-            <li><a href="index.html">Accueil</a></li>
-            <li><a href="index.html#projects">Projets</a></li>
-            <li><a href="index.html#studio">Studio</a></li>
-            <li><a href="index.html#contact">Contact</a></li>
+            <li><a href="index.html"><span class="lang-fr">Accueil</span><span class="lang-en">Home</span></a></li>
+            <li><a href="index.html#projects"><span class="lang-fr">Projets</span><span class="lang-en">Projects</span></a></li>
+            <li><a href="index.html#studio"><span class="lang-fr">Studio</span><span class="lang-en">Studio</span></a></li>
+            <li><a href="index.html#contact"><span class="lang-fr">Contact</span><span class="lang-en">Contact</span></a></li>
           </ul>
         </div>
         <div class="footer-col">
-          <h3 class="mono">Légal</h3>
+          <h3 class="mono">
+            <span class="lang-fr">Légal</span>
+            <span class="lang-en">Legal</span>
+          </h3>
           <ul>
-            <li><a href="confidentialite.html">Confidentialité</a></li>
-            <li><a href="mentions-legales.html">Mentions légales</a></li>
-            <li><a href="conditions-generales.html">CGU</a></li>
+            <li><a href="confidentialite.html"><span class="lang-fr">Confidentialité</span><span class="lang-en">Privacy</span></a></li>
+            <li><a href="mentions-legales.html"><span class="lang-fr">Mentions légales</span><span class="lang-en">Legal notice</span></a></li>
+            <li><a href="conditions-generales.html"><span class="lang-fr">CGU</span><span class="lang-en">Terms</span></a></li>
           </ul>
         </div>
       </div>
       <div class="footer-bottom">
         <span class="mono">© <span class="js-year">2026</span> Terminal Interface Studio</span>
-        <span class="mono">Tous droits réservés</span>
+        <span class="mono">
+          <span class="lang-fr">Tous droits réservés</span>
+          <span class="lang-en">All rights reserved</span>
+        </span>
       </div>
     </div>
   </footer>

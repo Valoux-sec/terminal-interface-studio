@@ -1,34 +1,53 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="fr" data-lang="fr">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Confidentialité — Terminal Interface Studio</title>
-  <meta name="description" content="Politique de confidentialité de Terminal Interface Studio : traitement des données utilisateur et appareil pour le site et les applications Android (Galaxy Siege Renewed, Solarmax Renewed), conformément au RGPD et au Règlement sur les données utilisateur de Google Play.">
+  <title>Confidentialité, Terminal Interface Studio</title>
+  <meta name="description" content="Politique de confidentialité : traitement des données utilisateur et appareil pour le site et les applications Android (Galaxy Siege Renewed, Solarmax Renewed), conforme au RGPD et au Règlement sur les données utilisateur de Google Play.">
   <meta name="theme-color" content="#090909">
+  <link rel="alternate" hreflang="fr" href="confidentialite.html">
+  <link rel="alternate" hreflang="en" href="confidentialite.html?lang=en">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23090909'/%3E%3Crect x='6' y='6' width='20' height='20' rx='2' fill='none' stroke='%23B5FF6D' stroke-width='2.5'/%3E%3Crect x='13' y='13' width='6' height='6' fill='%23B5FF6D'/%3E%3C/svg%3E">
+  <script>
+    (function () {
+      try {
+        var q = new URLSearchParams(location.search).get('lang');
+        var s = localStorage.getItem('tis-lang');
+        var l = q || s || ((navigator.language || '').toLowerCase().indexOf('en') === 0 ? 'en' : 'fr');
+        document.documentElement.setAttribute('lang', l);
+        document.documentElement.setAttribute('data-lang', l);
+      } catch (e) {}
+    })();
+  </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter+wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
 
-  <a class="skip-link" href="#main">Aller au contenu</a>
+  <a class="skip-link" href="#main"><span class="lang-fr">Aller au contenu</span><span class="lang-en">Skip to content</span></a>
 
   <header class="site-header" id="site-header">
     <div class="header-inner">
-      <a class="brand" href="index.html" aria-label="Terminal Interface Studio — accueil">
+      <a class="brand" href="index.html" aria-label="Terminal Interface Studio">
         <span class="brand-mark" aria-hidden="true"></span>
         TERMINAL INTERFACE STUDIO
       </a>
       <nav class="nav" aria-label="Navigation principale">
-        <a href="index.html#projects">Projets</a>
-        <a href="index.html#studio">Studio</a>
-        <a href="index.html#contact">Contact</a>
+        <a href="index.html#projects"><span class="lang-fr">Projets</span><span class="lang-en">Projects</span></a>
+        <a href="index.html#studio"><span class="lang-fr">Studio</span><span class="lang-en">Studio</span></a>
+        <a href="index.html#contact"><span class="lang-fr">Contact</span><span class="lang-en">Contact</span></a>
       </nav>
+      <div class="lang-switch" role="group" aria-label="Langue / Language">
+        <button type="button" class="lang-btn" data-lang-set="fr" aria-pressed="true">FR</button>
+        <span class="lang-sep" aria-hidden="true">/</span>
+        <button type="button" class="lang-btn" data-lang-set="en" aria-pressed="false">EN</button>
+      </div>
       <a class="header-cta" href="mailto:contact@terminal-interface.studio">
-        Nous contacter <span class="arrow" aria-hidden="true">→</span>
+        <span class="lang-fr">Nous contacter</span><span class="lang-en">Contact us</span>
+        <span class="arrow" aria-hidden="true">→</span>
       </a>
       <button class="nav-toggle" aria-expanded="false" aria-controls="nav-panel" aria-label="Menu">
         <span></span><span></span><span></span>
@@ -36,10 +55,21 @@
     </div>
     <nav class="nav-panel" id="nav-panel" aria-label="Navigation mobile">
       <ul>
-        <li><a href="index.html#projects">Projets</a></li>
-        <li><a href="index.html#studio">Studio</a></li>
-        <li><a href="index.html#contact">Contact</a></li>
-        <li><a href="mailto:contact@terminal-interface.studio">Nous contacter</a></li>
+        <li><a href="index.html#projects"><span class="lang-fr">Projets</span><span class="lang-en">Projects</span></a></li>
+        <li><a href="index.html#studio"><span class="lang-fr">Studio</span><span class="lang-en">Studio</span></a></li>
+        <li><a href="index.html#contact"><span class="lang-fr">Contact</span><span class="lang-en">Contact</span></a></li>
+        <li>
+          <a href="mailto:contact@terminal-interface.studio">
+            <span class="lang-fr">Nous contacter</span><span class="lang-en">Contact us</span>
+          </a>
+        </li>
+        <li>
+          <div class="lang-switch" role="group" aria-label="Langue / Language">
+            <button type="button" class="lang-btn" data-lang-set="fr" aria-pressed="true">FR</button>
+            <span class="lang-sep" aria-hidden="true">/</span>
+            <button type="button" class="lang-btn" data-lang-set="en" aria-pressed="false">EN</button>
+          </div>
+        </li>
       </ul>
     </nav>
   </header>
@@ -47,231 +77,226 @@
   <main id="main">
     <section class="legal-hero">
       <div class="container">
-        <p class="eyebrow">Document légal — RGPD & Google Play</p>
-        <h1 class="legal-title">Confidentialité</h1>
-        <span class="legal-updated mono">Dernière mise à jour — 15/12/2026</span>
+        <p class="eyebrow">
+          <span class="lang-fr">Document légal, RGPD et Google Play</span>
+          <span class="lang-en">Legal document, GDPR and Google Play</span>
+        </p>
+        <h1 class="legal-title">
+          <span class="lang-fr">Confidentialité</span>
+          <span class="lang-en">Privacy policy</span>
+        </h1>
+        <span class="legal-updated mono">
+          <span class="lang-fr">Dernière mise à jour : 15/12/2026</span>
+          <span class="lang-en">Last updated: December 15, 2026</span>
+        </span>
       </div>
     </section>
 
     <div class="container">
       <div class="legal-layout">
         <nav class="toc" aria-label="Table des matières">
-          <p class="toc-title mono">Sommaire</p>
+          <p class="toc-title mono">
+            <span class="lang-fr">Sommaire</span>
+            <span class="lang-en">Contents</span>
+          </p>
           <ul>
-            <li><a href="#responsable">Responsable du traitement</a></li>
-            <li><a href="#champ">Champ d'application</a></li>
-            <li><a href="#donnees">Données collectées</a></li>
-            <li><a href="#finalites">Finalités et consentement</a></li>
-            <li><a href="#tiers">Partage avec des tiers</a></li>
-            <li><a href="#transferts">Transferts internationaux</a></li>
-            <li><a href="#identifiants">ID publicitaire et cookies</a></li>
-            <li><a href="#droits">Vos droits et suppression</a></li>
-            <li><a href="#securite">Sécurité</a></li>
-            <li><a href="#enfants">Enfants</a></li>
-            <li><a href="#conservation">Conservation</a></li>
-            <li><a href="#modifications">Modifications</a></li>
+            <li><a href="#responsable"><span class="lang-fr">Responsable du traitement</span><span class="lang-en">Data controller</span></a></li>
+            <li><a href="#champ"><span class="lang-fr">Champ d'application</span><span class="lang-en">Scope</span></a></li>
+            <li><a href="#donnees"><span class="lang-fr">Données collectées</span><span class="lang-en">Data we collect</span></a></li>
+            <li><a href="#finalites"><span class="lang-fr">Finalités et consentement</span><span class="lang-en">Purposes and consent</span></a></li>
+            <li><a href="#tiers"><span class="lang-fr">Partage avec des tiers</span><span class="lang-en">Third parties</span></a></li>
+            <li><a href="#transferts"><span class="lang-fr">Transferts internationaux</span><span class="lang-en">International transfers</span></a></li>
+            <li><a href="#identifiants"><span class="lang-fr">ID publicitaire et cookies</span><span class="lang-en">Advertising ID and cookies</span></a></li>
+            <li><a href="#droits"><span class="lang-fr">Vos droits et suppression</span><span class="lang-en">Your rights and deletion</span></a></li>
+            <li><a href="#securite"><span class="lang-fr">Sécurité</span><span class="lang-en">Security</span></a></li>
+            <li><a href="#enfants"><span class="lang-fr">Enfants</span><span class="lang-en">Children</span></a></li>
+            <li><a href="#conservation"><span class="lang-fr">Conservation</span><span class="lang-en">Retention</span></a></li>
+            <li><a href="#modifications"><span class="lang-fr">Modifications</span><span class="lang-en">Changes</span></a></li>
           </ul>
         </nav>
 
         <div class="legal-content prose">
-          <h2 id="responsable">1. Responsable du traitement</h2>
+          <h2 id="responsable">1. <span class="lang-fr">Responsable du traitement</span><span class="lang-en">Data controller</span></h2>
           <p>
-            Le responsable du traitement des données est <strong>Terminal Interface Studio</strong>,
-            studio indépendant de développement de jeux vidéo. Pour toute question
-            relative à la protection de vos données personnelles, y compris pour
-            exercer vos droits ou demander la suppression de vos données,
-            écrivez à <a href="mailto:contact@terminal-interface.studio">contact@terminal-interface.studio</a>.
+            <span class="lang-fr">Le responsable du traitement des données est <strong>Terminal Interface Studio</strong>, studio indépendant de développement de jeux vidéo. Pour toute question relative à la protection de vos données personnelles, y compris pour exercer vos droits ou demander la suppression de vos données, écrivez à <a href="mailto:contact@terminal-interface.studio">contact@terminal-interface.studio</a>.</span>
+            <span class="lang-en">The data controller is <strong>Terminal Interface Studio</strong>, an independent game development studio. For any question about the protection of your personal data, including to exercise your rights or request data deletion, write to <a href="mailto:contact@terminal-interface.studio">contact@terminal-interface.studio</a>.</span>
           </p>
 
-          <h2 id="champ">2. Champ d'application</h2>
+          <h2 id="champ">2. <span class="lang-fr">Champ d'application</span><span class="lang-en">Scope</span></h2>
           <p>
-            La présente politique s'applique à l'ensemble des produits et services
-            de Terminal Interface Studio :
+            <span class="lang-fr">La présente politique s'applique à l'ensemble des produits et services de Terminal Interface Studio :</span>
+            <span class="lang-en">This policy applies to all products and services of Terminal Interface Studio:</span>
           </p>
           <ul>
-            <li>le présent site web (<strong>terminal-interface-studio</strong>) ;</li>
-            <li>les applications mobiles et logicielles du studio, notamment
-            <strong>Galaxy Siege Renewed</strong> et <strong>Solarmax Renewed</strong>
-            dans leurs versions Android et PC.</li>
+            <li>
+              <span class="lang-fr">le présent site web (<strong>terminal-interface-studio</strong>) ;</span>
+              <span class="lang-en">this website (<strong>terminal-interface-studio</strong>);</span>
+            </li>
+            <li>
+              <span class="lang-fr">les applications mobiles et logicielles du studio, notamment <strong>Galaxy Siege Renewed</strong> et <strong>Solarmax Renewed</strong> dans leurs versions Android et PC.</span>
+              <span class="lang-en">the studio's mobile and desktop applications, including <strong>Galaxy Siege Renewed</strong> and <strong>Solarmax Renewed</strong> in their Android and PC versions.</span>
+            </li>
           </ul>
           <p>
-            Elle décrit précisément les données collectées, les finalités du
-            traitement, les catégories de tiers avec lesquels des données sont
-            partagées et les moyens de les supprimer.
+            <span class="lang-fr">Elle décrit précisément les données collectées, les finalités du traitement, les catégories de tiers avec lesquels des données sont partagées et les moyens de les supprimer.</span>
+            <span class="lang-en">It describes exactly what data is collected, the purposes of processing, the categories of third parties data is shared with, and how to delete it.</span>
           </p>
 
-          <h2 id="donnees">3. Données collectées</h2>
+          <h2 id="donnees">3. <span class="lang-fr">Données collectées</span><span class="lang-en">Data we collect</span></h2>
           <p>
-            Nos applications ne nécessitent <strong>aucun compte utilisateur</strong> et
-            ne collectent <strong>aucune donnée directement identifiable</strong>
-            (ni nom, ni adresse e-mail, ni numéro de téléphone, ni contacts,
-            ni localisation GPS). Les seules données traitées le sont par les
-            régies publicitaires intégrées aux applications, afin d'afficher
-            et de mesurer les annonces.
+            <span class="lang-fr">Nos applications ne nécessitent <strong>aucun compte utilisateur</strong> et ne collectent <strong>aucune donnée directement identifiable</strong> (ni nom, ni adresse e-mail, ni numéro de téléphone, ni contacts, ni localisation GPS). Les seules données traitées le sont par les régies publicitaires intégrées aux applications, afin d'afficher et de mesurer les annonces.</span>
+            <span class="lang-en">Our apps do not require <strong>any user account</strong> and do not collect <strong>any directly identifiable data</strong> (no name, email address, phone number, contacts or GPS location). The only data processed is handled by the advertising partners built into the apps, in order to serve and measure ads.</span>
           </p>
 
           <div class="data-table-wrap">
             <table class="data-table">
               <thead>
                 <tr>
-                  <th>Donnée</th>
-                  <th>Finalité</th>
-                  <th>Destinataire</th>
+                  <th><span class="lang-fr">Donnée</span><span class="lang-en">Data</span></th>
+                  <th><span class="lang-fr">Finalité</span><span class="lang-en">Purpose</span></th>
+                  <th><span class="lang-fr">Destinataire</span><span class="lang-en">Recipient</span></th>
                 </tr>
               </thead>
               <tbody>
                 <tr>
-                  <td>Identifiant publicitaire (Google Advertising ID)</td>
-                  <td>Diffuser des annonces, mesurer leur performance, prévention de la fraude</td>
+                  <td><span class="lang-fr">Identifiant publicitaire (Google Advertising ID)</span><span class="lang-en">Advertising identifier (Google Advertising ID)</span></td>
+                  <td><span class="lang-fr">Diffuser des annonces, mesurer leur performance, prévention de la fraude</span><span class="lang-en">Serving ads, measuring ad performance, fraud prevention</span></td>
                   <td>Google AdMob / Unity Ads</td>
                 </tr>
                 <tr>
-                  <td>Adresse IP</td>
-                  <td>Diffusion des annonces, sécurité, géolocalisation approximative (au niveau du pays)</td>
+                  <td><span class="lang-fr">Adresse IP</span><span class="lang-en">IP address</span></td>
+                  <td><span class="lang-fr">Diffusion des annonces, sécurité, géolocalisation approximative au niveau du pays</span><span class="lang-en">Ad serving, security, approximate country-level location</span></td>
                   <td>Google AdMob / Unity Ads</td>
                 </tr>
                 <tr>
-                  <td>Informations sur l'appareil (modèle, version d'Android, langue, fuseau horaire)</td>
-                  <td>Compatibilité des annonces, diagnostics techniques</td>
+                  <td><span class="lang-fr">Informations sur l'appareil (modèle, version d'Android, langue, fuseau horaire)</span><span class="lang-en">Device information (model, Android version, language, time zone)</span></td>
+                  <td><span class="lang-fr">Compatibilité des annonces, diagnostics techniques</span><span class="lang-en">Ad compatibility, technical diagnostics</span></td>
                   <td>Google AdMob / Unity Ads</td>
                 </tr>
                 <tr>
-                  <td>Interactions avec les annonces (impressions, clics, vidéos visionnées)</td>
-                  <td>Mesure de performance et rémunération des annonces</td>
+                  <td><span class="lang-fr">Interactions avec les annonces (impressions, clics, vidéos visionnées)</span><span class="lang-en">Ad interactions (impressions, clicks, videos watched)</span></td>
+                  <td><span class="lang-fr">Mesure de performance et rémunération des annonces</span><span class="lang-en">Performance measurement and ad revenue reporting</span></td>
                   <td>Google AdMob / Unity Ads</td>
                 </tr>
                 <tr>
-                  <td>Journaux de plantage et de performance</td>
-                  <td>Correction des bugs, stabilité de l'application</td>
+                  <td><span class="lang-fr">Journaux de plantage et de performance</span><span class="lang-en">Crash and performance logs</span></td>
+                  <td><span class="lang-fr">Correction des bugs, stabilité de l'application</span><span class="lang-en">Bug fixing, app stability</span></td>
                   <td>Google AdMob / Unity Ads</td>
                 </tr>
                 <tr>
-                  <td>Progression et scores de jeu</td>
-                  <td>Fonctionnement du jeu — stockage local sur l'appareil uniquement, non transmis</td>
-                  <td>Aucun</td>
+                  <td><span class="lang-fr">Progression et scores de jeu</span><span class="lang-en">Game progress and scores</span></td>
+                  <td><span class="lang-fr">Fonctionnement du jeu, stockage local sur l'appareil uniquement, non transmis</span><span class="lang-en">Game operation, stored locally on the device only, never transmitted</span></td>
+                  <td><span class="lang-fr">Aucun</span><span class="lang-en">None</span></td>
                 </tr>
               </tbody>
             </table>
           </div>
 
           <p>
-            Le site web, pour sa part, est une vitrine statique :
-            <strong>aucun formulaire, aucun compte, aucun cookie, aucun traceur
-            publicitaire</strong>. Les seules données techniques sont les journaux
-            de l'hébergeur (GitHub Pages), conservés pour les stricts besoins
-            de sécurité et de fonctionnement du service.
+            <span class="lang-fr">Le site web, pour sa part, est une vitrine statique : <strong>aucun formulaire, aucun compte, aucun cookie, aucun traceur publicitaire</strong>. Les seules données techniques sont les journaux de l'hébergeur (GitHub Pages), conservés pour les stricts besoins de sécurité et de fonctionnement du service.</span>
+            <span class="lang-en">The website is a static showcase: <strong>no forms, no accounts, no cookies, no advertising trackers</strong>. The only technical data consists of hosting logs (GitHub Pages), kept strictly for the security and operation of the service.</span>
           </p>
 
-          <h2 id="finalites">4. Finalités et consentement</h2>
-          <p>Les traitements effectués par les applications reposent sur :</p>
-          <ul>
-            <li>votre <strong>consentement</strong> pour les annonces personnalisées ;</li>
-            <li>notre <strong>intérêt légitime</strong> pour la mesure d'audience,
-            la prévention de la fraude et la stabilité technique.</li>
-          </ul>
+          <h2 id="finalites">4. <span class="lang-fr">Finalités et consentement</span><span class="lang-en">Purposes and consent</span></h2>
           <p>
-            Dans l'Espace économique européen, au Royaume-Uni et en Suisse, un
-            <strong>bandeau de consentement</strong> est présenté au premier
-            lancement de l'application. Vous pouvez modifier votre choix à tout
-            moment dans les paramètres de l'application, ou en réinitialisant
-            votre identifiant publicitaire (voir section 8).
-          </p>
-
-          <h2 id="tiers">5. Partage avec des tiers</h2>
-          <p>
-            Nous ne vendons aucune donnée personnelle. Les seuls destinataires
-            sont les <strong>régies publicitaires</strong> intégrées aux applications,
-            qui agissent en tant que responsables de traitement indépendants ou
-            processeurs pour la diffusion des annonces :
+            <span class="lang-fr">Les traitements effectués par les applications reposent sur :</span>
+            <span class="lang-en">Processing carried out by the apps is based on:</span>
           </p>
           <ul>
-            <li><strong>Google AdMob</strong> — <a href="https://policies.google.com/privacy" rel="noopener">règles de confidentialité Google</a> ;</li>
-            <li><strong>Unity Ads</strong> — <a href="https://unity.com/legal/privacy-policy" rel="noopener">règles de confidentialité Unity</a>.</li>
+            <li>
+              <span class="lang-fr">votre <strong>consentement</strong> pour les annonces personnalisées ;</span>
+              <span class="lang-en">your <strong>consent</strong> for personalized ads;</span>
+            </li>
+            <li>
+              <span class="lang-fr">notre <strong>intérêt légitime</strong> pour la mesure d'audience, la prévention de la fraude et la stabilité technique.</span>
+              <span class="lang-en">our <strong>legitimate interest</strong> in audience measurement, fraud prevention and technical stability.</span>
+            </li>
           </ul>
           <p>
-            Ces partenaires peuvent utiliser les données décrites à la section 3
-            pour afficher des annonces, en mesurer les performances et lutter
-            contre la fraude, y compris en les recoupant avec d'autres
-            informations qu'ils détiennent.
+            <span class="lang-fr">Dans l'Espace économique européen, au Royaume-Uni et en Suisse, un <strong>bandeau de consentement</strong> est présenté au premier lancement de l'application. Vous pouvez modifier votre choix à tout moment dans les paramètres de l'application, ou en réinitialisant votre identifiant publicitaire (voir section 8).</span>
+            <span class="lang-en">In the European Economic Area, the United Kingdom and Switzerland, a <strong>consent screen</strong> is presented on first launch. You can change your choice at any time in the app settings, or by resetting your advertising ID (see section 8).</span>
           </p>
 
-          <h2 id="transferts">6. Transferts internationaux</h2>
+          <h2 id="tiers">5. <span class="lang-fr">Partage avec des tiers</span><span class="lang-en">Third parties</span></h2>
           <p>
-            Les régies publicitaires sont établies notamment aux États-Unis.
-            Les transferts de données hors de l'Union européenne sont encadrés
-            par des mécanismes de protection reconnus (clauses contractuelles
-            types de la Commission européenne ou décisions d'adéquation
-            équivalentes).
+            <span class="lang-fr">Nous ne vendons aucune donnée personnelle. Les seuls destinataires sont les <strong>régies publicitaires</strong> intégrées aux applications, qui agissent en tant que responsables de traitement indépendants ou processeurs pour la diffusion des annonces :</span>
+            <span class="lang-en">We never sell personal data. The only recipients are the <strong>advertising partners</strong> built into the apps, acting as independent controllers or processors for ad serving:</span>
           </p>
-
-          <h2 id="identifiants">7. ID publicitaire et technologies similaires</h2>
-          <p>
-            L'identifiant publicitaire Google est un identifiant réinitialisable,
-            propre à votre appareil, utilisé pour la personnalisation des
-            annonces. Il n'est pas lié à votre identité réelle et vous pouvez
-            le réinitialiser ou le supprimer à tout moment dans les paramètres
-            de votre appareil.
-          </p>
-          <p>
-            Le site web n'utilise aucun cookie publicitaire ni outil de mesure
-            d'audience tiers.
-          </p>
-
-          <h2 id="droits">8. Vos droits et suppression des données</h2>
-          <p>
-            Conformément au Règlement (UE) 2016/679 (RGPD), vous disposez des
-            droits d'accès, de rectification, d'effacement, de limitation,
-            d'opposition et de retrait du consentement. Pour les exercer,
-            écrivez à <a href="mailto:contact@terminal-interface.studio">contact@terminal-interface.studio</a>.
-          </p>
-          <p><strong>Supprimer ou réinitialiser les données liées à la publicité :</strong></p>
           <ul>
-            <li>Réinitialiser ou supprimer l'identifiant publicitaire :
-            <em>Paramètres Android → Google → Annonces</em> (selon les
-            versions : <em>Confidentialité → Annonces</em>) ;</li>
-            <li>Refuser la personnalisation des annonces via le même écran de
-            paramètres ;</li>
-            <li>Désinstaller l'application supprime les données locales stockées
-            sur l'appareil (progression, scores, préférences) ;</li>
-            <li>Pour toute demande de suppression complémentaire, nous contacter
-            à l'adresse ci-dessus — nous traitons les demandes sous 30 jours
-            au plus.</li>
+            <li><strong>Google AdMob</strong>, <a href="https://policies.google.com/privacy" rel="noopener"><span class="lang-fr">règles de confidentialité Google</span><span class="lang-en">Google privacy policy</span></a> ;</li>
+            <li><strong>Unity Ads</strong>, <a href="https://unity.com/legal/privacy-policy" rel="noopener"><span class="lang-fr">règles de confidentialité Unity</span><span class="lang-en">Unity privacy policy</span></a>.</li>
+          </ul>
+          <p>
+            <span class="lang-fr">Ces partenaires peuvent utiliser les données décrites à la section 3 pour afficher des annonces, en mesurer les performances et lutter contre la fraude, y compris en les recoupant avec d'autres informations qu'ils détiennent.</span>
+            <span class="lang-en">These partners may use the data described in section 3 to serve ads, measure their performance and fight fraud, including by combining it with other information they hold.</span>
+          </p>
+
+          <h2 id="transferts">6. <span class="lang-fr">Transferts internationaux</span><span class="lang-en">International transfers</span></h2>
+          <p>
+            <span class="lang-fr">Les régies publicitaires sont établies notamment aux États-Unis. Les transferts de données hors de l'Union européenne sont encadrés par des mécanismes de protection reconnus (clauses contractuelles types de la Commission européenne ou décisions d'adéquation équivalentes).</span>
+            <span class="lang-en">The advertising partners are established notably in the United States. Data transfers outside the European Union are governed by recognized protection mechanisms (European Commission standard contractual clauses or equivalent adequacy decisions).</span>
+          </p>
+
+          <h2 id="identifiants">7. <span class="lang-fr">ID publicitaire et technologies similaires</span><span class="lang-en">Advertising ID and similar technologies</span></h2>
+          <p>
+            <span class="lang-fr">L'identifiant publicitaire Google est un identifiant réinitialisable, propre à votre appareil, utilisé pour la personnalisation des annonces. Il n'est pas lié à votre identité réelle et vous pouvez le réinitialiser ou le supprimer à tout moment dans les paramètres de votre appareil.</span>
+            <span class="lang-en">The Google advertising ID is a resettable identifier, specific to your device, used for ad personalization. It is not tied to your real identity, and you can reset or delete it at any time in your device settings.</span>
+          </p>
+          <p>
+            <span class="lang-fr">Le site web n'utilise aucun cookie publicitaire ni outil de mesure d'audience tiers.</span>
+            <span class="lang-en">The website uses no advertising cookies and no third-party analytics.</span>
+          </p>
+
+          <h2 id="droits">8. <span class="lang-fr">Vos droits et suppression des données</span><span class="lang-en">Your rights and data deletion</span></h2>
+          <p>
+            <span class="lang-fr">Conformément au Règlement (UE) 2016/679 (RGPD), vous disposez des droits d'accès, de rectification, d'effacement, de limitation, d'opposition et de retrait du consentement. Pour les exercer, écrivez à <a href="mailto:contact@terminal-interface.studio">contact@terminal-interface.studio</a>.</span>
+            <span class="lang-en">Under Regulation (EU) 2016/679 (GDPR), you have the rights of access, rectification, erasure, restriction, objection and withdrawal of consent. To exercise them, write to <a href="mailto:contact@terminal-interface.studio">contact@terminal-interface.studio</a>.</span>
+          </p>
+          <p>
+            <span class="lang-fr"><strong>Supprimer ou réinitialiser les données liées à la publicité :</strong></span>
+            <span class="lang-en"><strong>Delete or reset advertising-related data:</strong></span>
+          </p>
+          <ul>
+            <li>
+              <span class="lang-fr">Réinitialiser ou supprimer l'identifiant publicitaire : <em>Paramètres Android, Google, Annonces</em> (selon les versions : <em>Confidentialité, Annonces</em>) ;</span>
+              <span class="lang-en">Reset or delete your advertising ID: <em>Android settings, Google, Ads</em> (on some versions: <em>Privacy, Ads</em>);</span>
+            </li>
+            <li>
+              <span class="lang-fr">Refuser la personnalisation des annonces via le même écran de paramètres ;</span>
+              <span class="lang-en">Opt out of ad personalization from the same settings screen;</span>
+            </li>
+            <li>
+              <span class="lang-fr">Désinstaller l'application supprime les données locales stockées sur l'appareil (progression, scores, préférences) ;</span>
+              <span class="lang-en">Uninstalling the app deletes all local data stored on the device (progress, scores, preferences);</span>
+            </li>
+            <li>
+              <span class="lang-fr">Pour toute demande de suppression complémentaire, nous contacter à l'adresse ci-dessus. Nous traitons les demandes sous 30 jours au plus.</span>
+              <span class="lang-en">For any additional deletion request, contact us at the address above. We process requests within 30 days at most.</span>
+            </li>
           </ul>
 
-          <h2 id="securite">9. Sécurité</h2>
+          <h2 id="securite">9. <span class="lang-fr">Sécurité</span><span class="lang-en">Security</span></h2>
           <p>
-            Le site est servi exclusivement via HTTPS. Nous appliquons le
-            principe de minimisation des données : les applications ne
-            collectent que ce qui est strictement nécessaire à la diffusion
-            honnête des annonces et au fonctionnement du jeu.
+            <span class="lang-fr">Le site est servi exclusivement via HTTPS. Nous appliquons le principe de minimisation des données : les applications ne collectent que ce qui est strictement nécessaire à la diffusion honnête des annonces et au fonctionnement du jeu.</span>
+            <span class="lang-en">The website is served exclusively over HTTPS. We apply data minimization: the apps only collect what is strictly necessary for honest ad delivery and game operation.</span>
           </p>
 
-          <h2 id="enfants">10. Enfants</h2>
+          <h2 id="enfants">10. <span class="lang-fr">Enfants</span><span class="lang-en">Children</span></h2>
           <p>
-            Nos applications ne sont pas destinées aux enfants de moins de
-            13 ans et ne permettent pas la création d'un compte. Les annonces
-            diffusées sont filtrées en conséquence. Si vous estimez qu'un
-            enfant nous a transmis des données personnelles, contactez-nous
-            afin que nous prenions les mesures de suppression appropriées.
+            <span class="lang-fr">Nos applications ne sont pas destinées aux enfants de moins de 13 ans et ne permettent pas la création d'un compte. Les annonces diffusées sont filtrées en conséquence. Si vous estimez qu'un enfant nous a transmis des données personnelles, contactez-nous afin que nous prenions les mesures de suppression appropriées.</span>
+            <span class="lang-en">Our apps are not directed at children under 13 and do not allow account creation. Ads served are filtered accordingly. If you believe a child has provided us with personal data, contact us so we can take appropriate deletion measures.</span>
           </p>
 
-          <h2 id="conservation">11. Conservation</h2>
+          <h2 id="conservation">11. <span class="lang-fr">Conservation</span><span class="lang-en">Retention</span></h2>
           <p>
-            Les données de progression et les préférences sont conservées
-            localement sur votre appareil jusqu'à la désinstallation de
-            l'application. Les données publicitaires sont conservées par les
-            régies selon leurs politiques respectives (généralement de 13 à
-            24 mois). Les journaux techniques du site sont conservés pour la
-            durée maximale prévue par l'hébergeur.
+            <span class="lang-fr">Les données de progression et les préférences sont conservées localement sur votre appareil jusqu'à la désinstallation de l'application. Les données publicitaires sont conservées par les régies selon leurs politiques respectives (généralement de 13 à 24 mois). Les journaux techniques du site sont conservés pour la durée maximale prévue par l'hébergeur.</span>
+            <span class="lang-en">Progress data and preferences are stored locally on your device until the app is uninstalled. Advertising data is retained by the ad partners according to their respective policies (typically 13 to 24 months). Website technical logs are kept for the maximum period set by the host.</span>
           </p>
 
-          <h2 id="modifications">12. Modifications</h2>
+          <h2 id="modifications">12. <span class="lang-fr">Modifications</span><span class="lang-en">Changes</span></h2>
           <p>
-            La présente politique peut être modifiée pour refléter une
-            évolution de nos applications, de nos partenaires publicitaires
-            ou de la réglementation (RGPD, Règlement sur les données
-            utilisateur de Google Play). La date de dernière mise à jour est
-            indiquée en tête de page.
+            <span class="lang-fr">La présente politique peut être modifiée pour refléter une évolution de nos applications, de nos partenaires publicitaires ou de la réglementation (RGPD, Règlement sur les données utilisateur de Google Play). La date de dernière mise à jour est indiquée en tête de page.</span>
+            <span class="lang-en">This policy may be updated to reflect changes in our apps, our advertising partners, or regulations (GDPR, Google Play User Data Policy). The last updated date appears at the top of this page.</span>
           </p>
         </div>
       </div>
@@ -286,30 +311,36 @@
             <span class="brand-mark" aria-hidden="true"></span>
             TERMINAL INTERFACE STUDIO
           </a>
-          <p>Independent game development. Building immersive digital experiences.</p>
-          <span class="mono">France — Remote</span>
+          <p>Independent game development.<br>Building immersive digital experiences.</p>
+          <span class="mono">France · Remote</span>
         </div>
         <div class="footer-col">
           <h3 class="mono">Studio</h3>
           <ul>
-            <li><a href="index.html">Accueil</a></li>
-            <li><a href="index.html#projects">Projets</a></li>
-            <li><a href="index.html#studio">Studio</a></li>
-            <li><a href="index.html#contact">Contact</a></li>
+            <li><a href="index.html"><span class="lang-fr">Accueil</span><span class="lang-en">Home</span></a></li>
+            <li><a href="index.html#projects"><span class="lang-fr">Projets</span><span class="lang-en">Projects</span></a></li>
+            <li><a href="index.html#studio"><span class="lang-fr">Studio</span><span class="lang-en">Studio</span></a></li>
+            <li><a href="index.html#contact"><span class="lang-fr">Contact</span><span class="lang-en">Contact</span></a></li>
           </ul>
         </div>
         <div class="footer-col">
-          <h3 class="mono">Légal</h3>
+          <h3 class="mono">
+            <span class="lang-fr">Légal</span>
+            <span class="lang-en">Legal</span>
+          </h3>
           <ul>
-            <li><a href="confidentialite.html">Confidentialité</a></li>
-            <li><a href="mentions-legales.html">Mentions légales</a></li>
-            <li><a href="conditions-generales.html">CGU</a></li>
+            <li><a href="confidentialite.html"><span class="lang-fr">Confidentialité</span><span class="lang-en">Privacy</span></a></li>
+            <li><a href="mentions-legales.html"><span class="lang-fr">Mentions légales</span><span class="lang-en">Legal notice</span></a></li>
+            <li><a href="conditions-generales.html"><span class="lang-fr">CGU</span><span class="lang-en">Terms</span></a></li>
           </ul>
         </div>
       </div>
       <div class="footer-bottom">
         <span class="mono">© <span class="js-year">2026</span> Terminal Interface Studio</span>
-        <span class="mono">Tous droits réservés</span>
+        <span class="mono">
+          <span class="lang-fr">Tous droits réservés</span>
+          <span class="lang-en">All rights reserved</span>
+        </span>
       </div>
     </div>
   </footer>

@@ -1,12 +1,25 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="fr" data-lang="fr">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Solarmax Renewed — Terminal Interface Studio</title>
-  <meta name="description" content="Solarmax Renewed : jeu de stratégie en temps réel autour d'un soleil mourant. Énergie, flottes orbitales et tempêtes solaires.">
+  <title>Solarmax Renewed, Terminal Interface Studio</title>
+  <meta name="description" content="Solarmax Renewed : jeu de stratégie en temps réel autour d'un soleil mourant. Énergie, flottes orbitales et tempêtes solaires, sur Android et PC.">
   <meta name="theme-color" content="#090909">
+  <link rel="alternate" hreflang="fr" href="projets/solarmax-renewed.html">
+  <link rel="alternate" hreflang="en" href="projets/solarmax-renewed.html?lang=en">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23090909'/%3E%3Crect x='6' y='6' width='20' height='20' rx='2' fill='none' stroke='%23B5FF6D' stroke-width='2.5'/%3E%3Crect x='13' y='13' width='6' height='6' fill='%23B5FF6D'/%3E%3C/svg%3E">
+  <script>
+    (function () {
+      try {
+        var q = new URLSearchParams(location.search).get('lang');
+        var s = localStorage.getItem('tis-lang');
+        var l = q || s || ((navigator.language || '').toLowerCase().indexOf('en') === 0 ? 'en' : 'fr');
+        document.documentElement.setAttribute('lang', l);
+        document.documentElement.setAttribute('data-lang', l);
+      } catch (e) {}
+    })();
+  </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -14,21 +27,27 @@
 </head>
 <body>
 
-  <a class="skip-link" href="#main">Aller au contenu</a>
+  <a class="skip-link" href="#main"><span class="lang-fr">Aller au contenu</span><span class="lang-en">Skip to content</span></a>
 
   <header class="site-header" id="site-header">
     <div class="header-inner">
-      <a class="brand" href="../index.html" aria-label="Terminal Interface Studio — accueil">
+      <a class="brand" href="../index.html" aria-label="Terminal Interface Studio">
         <span class="brand-mark" aria-hidden="true"></span>
         TERMINAL INTERFACE STUDIO
       </a>
       <nav class="nav" aria-label="Navigation principale">
-        <a href="../index.html#projects">Projets</a>
-        <a href="../index.html#studio">Studio</a>
-        <a href="../index.html#contact">Contact</a>
+        <a href="../index.html#projects"><span class="lang-fr">Projets</span><span class="lang-en">Projects</span></a>
+        <a href="../index.html#studio"><span class="lang-fr">Studio</span><span class="lang-en">Studio</span></a>
+        <a href="../index.html#contact"><span class="lang-fr">Contact</span><span class="lang-en">Contact</span></a>
       </nav>
+      <div class="lang-switch" role="group" aria-label="Langue / Language">
+        <button type="button" class="lang-btn" data-lang-set="fr" aria-pressed="true">FR</button>
+        <span class="lang-sep" aria-hidden="true">/</span>
+        <button type="button" class="lang-btn" data-lang-set="en" aria-pressed="false">EN</button>
+      </div>
       <a class="header-cta" href="mailto:contact@terminal-interface.studio">
-        Nous contacter <span class="arrow" aria-hidden="true">→</span>
+        <span class="lang-fr">Nous contacter</span><span class="lang-en">Contact us</span>
+        <span class="arrow" aria-hidden="true">→</span>
       </a>
       <button class="nav-toggle" aria-expanded="false" aria-controls="nav-panel" aria-label="Menu">
         <span></span><span></span><span></span>
@@ -36,10 +55,21 @@
     </div>
     <nav class="nav-panel" id="nav-panel" aria-label="Navigation mobile">
       <ul>
-        <li><a href="../index.html#projects">Projets</a></li>
-        <li><a href="../index.html#studio">Studio</a></li>
-        <li><a href="../index.html#contact">Contact</a></li>
-        <li><a href="mailto:contact@terminal-interface.studio">Nous contacter</a></li>
+        <li><a href="../index.html#projects"><span class="lang-fr">Projets</span><span class="lang-en">Projects</span></a></li>
+        <li><a href="../index.html#studio"><span class="lang-fr">Studio</span><span class="lang-en">Studio</span></a></li>
+        <li><a href="../index.html#contact"><span class="lang-fr">Contact</span><span class="lang-en">Contact</span></a></li>
+        <li>
+          <a href="mailto:contact@terminal-interface.studio">
+            <span class="lang-fr">Nous contacter</span><span class="lang-en">Contact us</span>
+          </a>
+        </li>
+        <li>
+          <div class="lang-switch" role="group" aria-label="Langue / Language">
+            <button type="button" class="lang-btn" data-lang-set="fr" aria-pressed="true">FR</button>
+            <span class="lang-sep" aria-hidden="true">/</span>
+            <button type="button" class="lang-btn" data-lang-set="en" aria-pressed="false">EN</button>
+          </div>
+        </li>
       </ul>
     </nav>
   </header>
@@ -48,24 +78,29 @@
     <article>
       <section class="project-hero">
         <div class="container">
-          <a class="back-link" href="../index.html#projects"><span class="arrow" aria-hidden="true">←</span> Projets</a>
-          <p class="eyebrow eyebrow-spaced">PRJ-02 — Prototype</p>
+          <a class="back-link" href="../index.html#projects"><span class="arrow" aria-hidden="true">←</span>
+            <span class="lang-fr">Projets</span><span class="lang-en">Projects</span>
+          </a>
+          <p class="eyebrow eyebrow-spaced">
+            <span class="lang-fr">PRJ-02 / PROTOTYPE</span>
+            <span class="lang-en">PRJ-02 / PROTOTYPE</span>
+          </p>
           <h1 class="project-title">Solarmax Renewed</h1>
           <p class="project-lead">
-            Un jeu de stratégie en temps réel autour d'un soleil mourant.
-            Gérez l'énergie, orchestrez vos flottes, survivez aux tempêtes solaires.
+            <span class="lang-fr">Un jeu de stratégie en temps réel autour d'un soleil mourant. Gérez l'énergie, orchestrez vos flottes, survivez aux tempêtes solaires.</span>
+            <span class="lang-en">A real-time strategy game around a dying sun. Manage energy, command your fleets, survive the solar storms.</span>
           </p>
           <dl class="project-meta">
             <div>
-              <dt class="mono">Statut</dt>
-              <dd>Prototype</dd>
+              <dt class="mono"><span class="lang-fr">Statut</span><span class="lang-en">Status</span></dt>
+              <dd><span class="lang-fr">Prototype</span><span class="lang-en">Prototype</span></dd>
             </div>
             <div>
-              <dt class="mono">Plateformes</dt>
+              <dt class="mono"><span class="lang-fr">Plateformes</span><span class="lang-en">Platforms</span></dt>
               <dd>Android · PC</dd>
             </div>
             <div>
-              <dt class="mono">Sortie prévue</dt>
+              <dt class="mono"><span class="lang-fr">Sortie prévue</span><span class="lang-en">Planned release</span></dt>
               <dd>2028</dd>
             </div>
           </dl>
@@ -74,50 +109,69 @@
 
       <div class="container">
         <div class="project-cover reveal">
-          <img src="../assets/img/solarmax-renewed.svg" alt="Un soleil mourant éclairant une planète et un satellite en orbite" width="1600" height="900">
+          <img src="../assets/img/solarmax-renewed.svg" alt="A dying sun lighting a planet and a satellite" width="1600" height="900">
         </div>
       </div>
 
       <section class="section">
         <div class="container">
           <div class="project-body reveal">
-            <h2>Le jeu</h2>
+            <h2><span class="lang-fr">Le jeu</span><span class="lang-en">The game</span></h2>
             <p>
-              Solarmax Renewed est un RTS compact où l'énergie est la seule ressource
-              qui compte. Vous commandez une flotte orbitale autour d'un soleil
-              mourant : chaque éruption est une opportunité, chaque blackout
-              une menace. Les parties durent douze minutes et se lisent d'un coup d'œil.
+              <span class="lang-fr">Solarmax Renewed est un RTS compact où l'énergie est la seule ressource qui compte. Vous commandez une flotte orbitale autour d'un soleil mourant : chaque éruption est une opportunité, chaque blackout une menace. Les parties durent douze minutes et se lisent d'un coup d'œil.</span>
+              <span class="lang-en">Solarmax Renewed is a compact RTS where energy is the only resource that matters. You command an orbital fleet around a dying sun: every eruption is an opportunity, every blackout a threat. Matches last twelve minutes and read at a glance.</span>
             </p>
             <p>
-              Pas de campagne de trente heures, pas de files d'attente de production :
-              une arène, deux à quatre commandants, et une météo solaire qui réécrit
-              la partie toutes les quatre minutes. Le prototype actuel valide la
-              boucle principale ; nous itérons sur la lisibilité des informations.
+              <span class="lang-fr">Pas de campagne de trente heures, pas de files d'attente de production : une arène, deux à quatre commandants, et une météo solaire qui réécrit la partie toutes les quatre minutes. Le prototype actuel valide la boucle principale ; nous itérons sur la lisibilité des informations.</span>
+              <span class="lang-en">No thirty-hour campaign, no production queues: one arena, two to four commanders, and a solar weather system that rewrites the match every four minutes. The current prototype validates the core loop; we are iterating on information readability.</span>
             </p>
 
-            <h2>Points clés</h2>
+            <h2><span class="lang-fr">Points clés</span><span class="lang-en">Key features</span></h2>
             <ul>
-              <li>Parties de douze minutes, pensées pour le jeu en ligne.</li>
-              <li>Événements solaires dynamiques qui redessinent la carte.</li>
-              <li>Interface minimaliste : une seule ressource, zéro menu en jeu.</li>
-              <li>Mode spectateur et replays intégrés.</li>
+              <li>
+                <span class="lang-fr">Parties de douze minutes, pensées pour le jeu en ligne.</span>
+                <span class="lang-en">Twelve-minute matches, designed for online play.</span>
+              </li>
+              <li>
+                <span class="lang-fr">Événements solaires dynamiques qui redessinent la carte.</span>
+                <span class="lang-en">Dynamic solar events that redraw the map.</span>
+              </li>
+              <li>
+                <span class="lang-fr">Interface minimaliste : une seule ressource, zéro menu en jeu.</span>
+                <span class="lang-en">Minimal interface: a single resource, zero in-game menus.</span>
+              </li>
+              <li>
+                <span class="lang-fr">Mode spectateur et replays intégrés.</span>
+                <span class="lang-en">Built-in spectator mode and replays.</span>
+              </li>
             </ul>
 
-            <h2>État d'avancement</h2>
+            <h2><span class="lang-fr">État d'avancement</span><span class="lang-en">Development status</span></h2>
             <p>
-              Le projet en est au stade prototype. La boucle énergie / éruption
-              est jouable de bout en bout ; les factions, l'interface et
-              l'équilibrage arrivent dans la prochaine phase de production.
+              <span class="lang-fr">Le projet en est au stade prototype. La boucle énergie et éruption est jouable de bout en bout ; les factions, l'interface et l'équilibrage arrivent dans la prochaine phase de production.</span>
+              <span class="lang-en">The project is at the prototype stage. The energy and eruption loop is playable end to end; factions, interface and balancing come in the next production phase.</span>
             </p>
             <p>
-              La distribution se fera en direct, sur PC et Android.
-              Aucune sortie Steam n'est prévue pour le moment.
+              <span class="lang-fr">La distribution se fera en direct, sur PC et Android. Aucune sortie Steam n'est prévue pour le moment.</span>
+              <span class="lang-en">Distribution will be direct, on PC and Android. No Steam release is planned at this time.</span>
             </p>
 
             <div class="project-cta">
-              <a class="btn btn-primary" href="mailto:contact@terminal-interface.studio?subject=Solarmax%20Renewed">Suivre le projet <span class="arrow" aria-hidden="true">→</span></a>
-              <a class="btn btn-ghost" href="../index.html#contact">Contacter le studio</a>
+              <a class="btn btn-primary" href="mailto:contact@terminal-interface.studio?subject=Solarmax%20Renewed">
+                <span class="lang-fr">Suivre le projet</span><span class="lang-en">Follow the project</span>
+                <span class="arrow" aria-hidden="true">→</span>
+              </a>
+              <a class="btn btn-ghost" href="../index.html#contact">
+                <span class="lang-fr">Contacter le studio</span><span class="lang-en">Contact the studio</span>
+              </a>
             </div>
+
+            <nav class="project-nav" aria-label="Autre projet">
+              <a href="galaxy-siege-renewed.html">
+                <span class="mono"><span class="lang-fr">Projet précédent</span><span class="lang-en">Previous project</span></span>
+                <strong>Galaxy Siege Renewed</strong>
+              </a>
+            </nav>
           </div>
         </div>
       </section>
@@ -132,30 +186,36 @@
             <span class="brand-mark" aria-hidden="true"></span>
             TERMINAL INTERFACE STUDIO
           </a>
-          <p>Independent game development. Building immersive digital experiences.</p>
-          <span class="mono">France — Remote</span>
+          <p>Independent game development.<br>Building immersive digital experiences.</p>
+          <span class="mono">France · Remote</span>
         </div>
         <div class="footer-col">
           <h3 class="mono">Studio</h3>
           <ul>
-            <li><a href="../index.html">Accueil</a></li>
-            <li><a href="../index.html#projects">Projets</a></li>
-            <li><a href="../index.html#studio">Studio</a></li>
-            <li><a href="../index.html#contact">Contact</a></li>
+            <li><a href="../index.html"><span class="lang-fr">Accueil</span><span class="lang-en">Home</span></a></li>
+            <li><a href="../index.html#projects"><span class="lang-fr">Projets</span><span class="lang-en">Projects</span></a></li>
+            <li><a href="../index.html#studio"><span class="lang-fr">Studio</span><span class="lang-en">Studio</span></a></li>
+            <li><a href="../index.html#contact"><span class="lang-fr">Contact</span><span class="lang-en">Contact</span></a></li>
           </ul>
         </div>
         <div class="footer-col">
-          <h3 class="mono">Légal</h3>
+          <h3 class="mono">
+            <span class="lang-fr">Légal</span>
+            <span class="lang-en">Legal</span>
+          </h3>
           <ul>
-            <li><a href="../confidentialite.html">Confidentialité</a></li>
-            <li><a href="../mentions-legales.html">Mentions légales</a></li>
-            <li><a href="../conditions-generales.html">CGU</a></li>
+            <li><a href="../confidentialite.html"><span class="lang-fr">Confidentialité</span><span class="lang-en">Privacy</span></a></li>
+            <li><a href="../mentions-legales.html"><span class="lang-fr">Mentions légales</span><span class="lang-en">Legal notice</span></a></li>
+            <li><a href="../conditions-generales.html"><span class="lang-fr">CGU</span><span class="lang-en">Terms</span></a></li>
           </ul>
         </div>
       </div>
       <div class="footer-bottom">
         <span class="mono">© <span class="js-year">2026</span> Terminal Interface Studio</span>
-        <span class="mono">Tous droits réservés</span>
+        <span class="mono">
+          <span class="lang-fr">Tous droits réservés</span>
+          <span class="lang-en">All rights reserved</span>
+        </span>
       </div>
     </div>
   </footer>
