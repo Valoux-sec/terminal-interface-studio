@@ -1,0 +1,153 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-label="Illustration de Solarmax Renewed : un soleil mourant éclaire une planète et un satellite en orbite">
+  <defs>
+    <linearGradient id="sm-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0b0b0d"/>
+      <stop offset="1" stop-color="#121214"/>
+    </linearGradient>
+    <radialGradient id="sm-sun" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#FFFDF4"/>
+      <stop offset="0.45" stop-color="#F1EBD6"/>
+      <stop offset="0.78" stop-color="rgba(241,235,214,0.22)"/>
+      <stop offset="1" stop-color="rgba(241,235,214,0)"/>
+    </radialGradient>
+    <radialGradient id="sm-corona" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="rgba(255,253,240,0.14)"/>
+      <stop offset="0.55" stop-color="rgba(255,253,240,0.05)"/>
+      <stop offset="1" stop-color="rgba(255,253,240,0)"/>
+    </radialGradient>
+    <radialGradient id="sm-lit" cx="0.5" cy="0.5" r="0.8" fx="0.95" fy="0.11">
+      <stop offset="0" stop-color="rgba(255,253,240,0.2)"/>
+      <stop offset="0.45" stop-color="rgba(255,253,240,0.05)"/>
+      <stop offset="1" stop-color="rgba(255,253,240,0)"/>
+    </radialGradient>
+    <radialGradient id="sm-vignette" cx="0.5" cy="0.45" r="0.78">
+      <stop offset="0.5" stop-color="rgba(9,9,9,0)"/>
+      <stop offset="1" stop-color="rgba(9,9,9,0.85)"/>
+    </radialGradient>
+    <filter id="sm-soft" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+    <filter id="sm-soft-sm" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="6"/>
+    </filter>
+  </defs>
+
+  <style>
+    .tw { animation: sm-tw 4s ease-in-out infinite; }
+    .tw-2 { animation-delay: 1.5s; }
+    .tw-3 { animation-delay: 2.8s; }
+    .blink { animation: sm-blink 1.8s steps(1, end) infinite; }
+    @keyframes sm-tw { 0%, 100% { opacity: 0.25; } 50% { opacity: 0.9; } }
+    @keyframes sm-blink { 0%, 60% { opacity: 0.15; } 61%, 100% { opacity: 1; } }
+    @media (prefers-reduced-motion: reduce) { .tw, .tw-2, .tw-3, .blink { animation: none; opacity: 0.7; } }
+  </style>
+
+  <rect width="1600" height="900" fill="url(#sm-bg)"/>
+
+  <!-- nébuleuses -->
+  <ellipse cx="1320" cy="210" rx="470" ry="230" fill="rgba(181,255,109,0.026)" filter="url(#sm-soft)"/>
+  <ellipse cx="300" cy="520" rx="420" ry="240" fill="rgba(255,255,255,0.02)" filter="url(#sm-soft)"/>
+
+  <!-- champ d'étoiles -->
+  <g fill="#F2F2F2">
+    <circle cx="120" cy="90" r="1.5" opacity="0.5"/>
+    <circle cx="250" cy="160" r="1" opacity="0.35"/>
+    <circle cx="360" cy="60" r="2" opacity="0.7"/>
+    <circle cx="470" cy="170" r="1.2" opacity="0.4"/>
+    <circle cx="560" cy="70" r="1.6" opacity="0.55"/>
+    <circle cx="660" cy="180" r="1" opacity="0.3"/>
+    <circle cx="880" cy="60" r="1.2" opacity="0.45"/>
+    <circle cx="980" cy="150" r="1" opacity="0.35"/>
+    <circle cx="1060" cy="70" r="1.8" opacity="0.6"/>
+    <circle cx="1180" cy="140" r="1.1" opacity="0.4"/>
+    <circle cx="1290" cy="80" r="1.4" opacity="0.5"/>
+    <circle cx="1420" cy="120" r="2" opacity="0.65"/>
+    <circle cx="1530" cy="200" r="1.3" opacity="0.45"/>
+    <circle cx="90" cy="280" r="1.2" opacity="0.4"/>
+    <circle cx="200" cy="330" r="1.6" opacity="0.55"/>
+    <circle cx="330" cy="390" r="1" opacity="0.3"/>
+    <circle cx="140" cy="470" r="1.8" opacity="0.6"/>
+    <circle cx="260" cy="560" r="1.2" opacity="0.4"/>
+    <circle cx="90" cy="640" r="1" opacity="0.3"/>
+    <circle cx="220" cy="720" r="1.5" opacity="0.5"/>
+    <circle cx="350" cy="800" r="1" opacity="0.35"/>
+    <circle cx="480" cy="420" r="1.3" opacity="0.45"/>
+    <circle cx="610" cy="520" r="1" opacity="0.3"/>
+    <circle cx="720" cy="640" r="1.4" opacity="0.45"/>
+    <circle cx="900" cy="760" r="1" opacity="0.35"/>
+    <circle cx="1120" cy="700" r="1.1" opacity="0.4"/>
+    <circle cx="1290" cy="640" r="1" opacity="0.35"/>
+    <circle cx="1410" cy="520" r="1.6" opacity="0.55"/>
+    <circle cx="1520" cy="380" r="1" opacity="0.3"/>
+    <circle cx="1560" cy="620" r="1.3" opacity="0.45"/>
+    <circle cx="350" cy="200" r="1" opacity="0.35"/>
+    <circle cx="640" cy="260" r="1" opacity="0.4"/>
+    <circle cx="1010" cy="240" r="1.2" opacity="0.4"/>
+    <circle cx="1360" cy="300" r="1" opacity="0.35"/>
+  </g>
+
+  <!-- étoiles scintillantes -->
+  <g fill="#F2F2F2">
+    <circle class="tw" cx="1540" cy="440" r="2.2" opacity="0.75"/>
+    <circle cx="1540" cy="440" r="14" opacity="0.06" filter="url(#sm-soft-sm)"/>
+    <circle class="tw tw-2" cx="180" cy="200" r="2" opacity="0.7"/>
+    <circle cx="180" cy="200" r="12" opacity="0.05" filter="url(#sm-soft-sm)"/>
+    <circle class="tw tw-3" cx="1300" cy="780" r="2.2" opacity="0.75"/>
+    <circle cx="1300" cy="780" r="13" opacity="0.055" filter="url(#sm-soft-sm)"/>
+    <circle class="tw tw-2" cx="460" cy="140" r="1.8" opacity="0.6"/>
+    <circle cx="460" cy="140" r="11" opacity="0.045" filter="url(#sm-soft-sm)"/>
+    <circle class="tw tw-3" cx="880" cy="840" r="2" opacity="0.7"/>
+    <circle cx="880" cy="840" r="12" opacity="0.05" filter="url(#sm-soft-sm)"/>
+  </g>
+
+  <!-- éruptions solaires lointaines -->
+  <path d="M 180 200 Q 420 120 700 170" fill="none" stroke="#F2F2F2" stroke-opacity="0.07" stroke-width="1.5"/>
+  <path d="M 120 760 Q 460 800 820 740" fill="none" stroke="#F2F2F2" stroke-opacity="0.06" stroke-width="1.5"/>
+
+  <!-- couronne et rayons -->
+  <circle cx="800" cy="430" r="520" fill="url(#sm-corona)"/>
+  <g fill="#F2F2F2">
+    <polygon points="1033,496 1104,458 1607,573" opacity="0.04"/>
+    <polygon points="969,609 1006,640 1286,934" opacity="0.05"/>
+    <polygon points="858,685 817,717 919,1282" opacity="0.04"/>
+    <polygon points="660,647 689,686 491,1013" opacity="0.05"/>
+    <polygon points="528,529 557,565 86,780" opacity="0.045"/>
+    <polygon points="486,469 500,399 -9,305" opacity="0.04"/>
+    <polygon points="598,252 628,222 -163,-161" opacity="0.05"/>
+    <polygon points="742,205 776,182 655,-254" opacity="0.04"/>
+    <polygon points="940,213 901,169 1180,-285" opacity="0.045"/>
+    <polygon points="1068,331 1035,290 1500,98" opacity="0.04"/>
+  </g>
+
+  <!-- anneaux orbitaux -->
+  <g fill="none" stroke="#F2F2F2">
+    <ellipse cx="800" cy="430" rx="640" ry="165" transform="rotate(-12 800 430)" stroke-opacity="0.05"/>
+    <ellipse cx="800" cy="430" rx="820" ry="205" transform="rotate(-12 800 430)" stroke-opacity="0.03"/>
+  </g>
+
+  <!-- protubérances -->
+  <path d="M 1035 515 A 250 250 0 0 1 986 597" fill="none" stroke="rgba(255,253,240,0.3)" stroke-width="2"/>
+  <path d="M 565 344 A 250 250 0 0 1 598 269" fill="none" stroke="rgba(255,253,240,0.28)" stroke-width="2"/>
+  <path d="M 961 238 A 250 250 0 0 0 925 198" fill="none" stroke="rgba(255,253,240,0.22)" stroke-width="2"/>
+
+  <!-- soleil -->
+  <circle cx="800" cy="430" r="250" fill="url(#sm-sun)"/>
+
+  <!-- planète éclairée -->
+  <circle cx="500" cy="690" r="270" fill="#131313"/>
+  <circle cx="500" cy="690" r="270" fill="url(#sm-lit)"/>
+  <path d="M 610 444 A 270 270 0 0 1 760 616" fill="none" stroke="rgba(255,253,240,0.55)" stroke-width="2.5"/>
+  <path d="M 610 444 A 270 270 0 0 1 760 616" fill="none" stroke="rgba(255,253,240,0.12)" stroke-width="9" filter="url(#sm-soft-sm)"/>
+  <circle cx="500" cy="690" r="270" fill="none" stroke="#F2F2F2" stroke-opacity="0.12" stroke-width="1.5"/>
+
+  <!-- satellite -->
+  <g>
+    <rect x="1124" y="236" width="34" height="8" rx="1" fill="#191919" stroke="rgba(242,242,242,0.12)"/>
+    <rect x="1222" y="236" width="34" height="8" rx="1" fill="#191919" stroke="rgba(242,242,242,0.12)"/>
+    <rect x="1166" y="234" width="28" height="12" rx="2" fill="#1b1b1b" stroke="rgba(242,242,242,0.18)"/>
+    <circle cx="1194" cy="240" r="5" fill="none" stroke="rgba(242,242,242,0.25)"/>
+    <circle class="blink" cx="1169" cy="238" r="2.5" fill="#B5FF6D"/>
+  </g>
+
+  <rect width="1600" height="900" fill="url(#sm-vignette)"/>
+</svg>
