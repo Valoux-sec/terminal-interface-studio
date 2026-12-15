@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="fr" data-lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Suppression des données, Terminal Interface Studio</title>
+  <meta name="description" content="Demande de suppression des données pour les applications Terminal Interface Studio : réinitialisation de l'identifiant publicitaire, suppression des données locales, contact.">
+  <meta name="theme-color" content="#090909">
+  <link rel="alternate" hreflang="fr" href="suppression-donnees.html">
+  <link rel="alternate" hreflang="en" href="suppression-donnees.html?lang=en">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23090909'/%3E%3Crect x='6' y='6' width='20' height='20' rx='2' fill='none' stroke='%23B5FF6D' stroke-width='2.5'/%3E%3Crect x='13' y='13' width='6' height='6' fill='%23B5FF6D'/%3E%3C/svg%3E">
+  <script>
+    (function () {
+      try {
+        var q = new URLSearchParams(location.search).get('lang');
+        var s = localStorage.getItem('tis-lang');
+        var l = q || s || ((navigator.language || '').toLowerCase().indexOf('en') === 0 ? 'en' : 'fr');
+        document.documentElement.setAttribute('lang', l);
+        document.documentElement.setAttribute('data-lang', l);
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <a class="skip-link" href="#main"><span class="lang-fr">Aller au contenu</span><span class="lang-en">Skip to content</span></a>
+
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html" aria-label="Terminal Interface Studio">
+        <span class="brand-mark" aria-hidden="true"></span>
+        TERMINAL INTERFACE STUDIO
+      </a>
+      <nav class="nav" aria-label="Navigation principale">
+        <a href="index.html#projects"><span class="lang-fr">Projets</span><span class="lang-en">Projects</span></a>
+        <a href="index.html#studio"><span class="lang-fr">Studio</span><span class="lang-en">Studio</span></a>
+        <a href="index.html#contact"><span class="lang-fr">Contact</span><span class="lang-en">Contact</span></a>
+      </nav>
+      <div class="lang-switch" role="group" aria-label="Langue / Language">
+        <button type="button" class="lang-btn" data-lang-set="fr" aria-pressed="true">FR</button>
+        <span class="lang-sep" aria-hidden="true">/</span>
+        <button type="button" class="lang-btn" data-lang-set="en" aria-pressed="false">EN</button>
+      </div>
+      <a class="header-cta" href="mailto:contact@terminal-interface.studio">
+        <span class="lang-fr">Nous contacter</span><span class="lang-en">Contact us</span>
+        <span class="arrow" aria-hidden="true">→</span>
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-panel" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <nav class="nav-panel" id="nav-panel" aria-label="Navigation mobile">
+      <ul>
+        <li><a href="index.html#projects"><span class="lang-fr">Projets</span><span class="lang-en">Projects</span></a></li>
+        <li><a href="index.html#studio"><span class="lang-fr">Studio</span><span class="lang-en">Studio</span></a></li>
+        <li><a href="index.html#contact"><span class="lang-fr">Contact</span><span class="lang-en">Contact</span></a></li>
+        <li>
+          <a href="mailto:contact@terminal-interface.studio">
+            <span class="lang-fr">Nous contacter</span><span class="lang-en">Contact us</span>
+          </a>
+        </li>
+        <li>
+          <div class="lang-switch" role="group" aria-label="Langue / Language">
+            <button type="button" class="lang-btn" data-lang-set="fr" aria-pressed="true">FR</button>
+            <span class="lang-sep" aria-hidden="true">/</span>
+            <button type="button" class="lang-btn" data-lang-set="en" aria-pressed="false">EN</button>
+          </div>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="legal-hero">
+      <div class="container">
+        <p class="eyebrow">
+          <span class="lang-fr">RGPD et Google Play, demande de suppression</span>
+          <span class="lang-en">GDPR and Google Play, deletion request</span>
+        </p>
+        <h1 class="legal-title">
+          <span class="lang-fr">Suppression des données</span>
+          <span class="lang-en">Data deletion</span>
+        </h1>
+        <span class="legal-updated mono">
+          <span class="lang-fr">Dernière mise à jour : 15/12/2026</span>
+          <span class="lang-en">Last updated: December 15, 2026</span>
+        </span>
+      </div>
+    </section>
+
+    <div class="container">
+      <div class="legal-layout">
+        <nav class="toc" aria-label="Table des matières">
+          <p class="toc-title mono">
+            <span class="lang-fr">Sommaire</span>
+            <span class="lang-en">Contents</span>
+          </p>
+          <ul>
+            <li><a href="#resume"><span class="lang-fr">Ce que vous pouvez supprimer</span><span class="lang-en">What you can delete</span></a></li>
+            <li><a href="#idpub"><span class="lang-fr">Réinitialiser l'ID publicitaire</span><span class="lang-en">Reset your advertising ID</span></a></li>
+            <li><a href="#local"><span class="lang-fr">Supprimer les données du jeu</span><span class="lang-en">Delete game data</span></a></li>
+            <li><a href="#email"><span class="lang-fr">Demande par e-mail</span><span class="lang-en">Request by email</span></a></li>
+            <li><a href="#jamais"><span class="lang-fr">Ce que nous ne détenons pas</span><span class="lang-en">What we never hold</span></a></li>
+            <li><a href="#faq"><span class="lang-fr">Questions fréquentes</span><span class="lang-en">FAQ</span></a></li>
+          </ul>
+        </nav>
+
+        <div class="legal-content prose">
+          <h2 id="resume">1. <span class="lang-fr">Ce que vous pouvez supprimer</span><span class="lang-en">What you can delete</span></h2>
+          <p>
+            <span class="lang-fr">Nos applications (notamment <strong>Galaxy Siege Renewed</strong> et <strong>Solarmax Renewed</strong>) ne créent aucun compte et ne stockent aucune donnée personnelle sur nos serveurs. Les seules données concernées par une suppression sont :</span>
+            <span class="lang-en">Our apps (including <strong>Galaxy Siege Renewed</strong> and <strong>Solarmax Renewed</strong>) create no account and store no personal data on our servers. The only data relevant to deletion is:</span>
+          </p>
+          <ul>
+            <li>
+              <span class="lang-fr">l'identifiant publicitaire et les données d'annonces détenues par nos partenaires <strong>Google AdMob</strong> et <strong>Unity Ads</strong> ;</span>
+              <span class="lang-en">your advertising ID and advertising data held by our partners <strong>Google AdMob</strong> and <strong>Unity Ads</strong>;</span>
+            </li>
+            <li>
+              <span class="lang-fr">les données locales du jeu stockées sur votre appareil (progression, scores, préférences).</span>
+              <span class="lang-en">local game data stored on your device (progress, scores, preferences).</span>
+            </li>
+          </ul>
+
+          <h2 id="idpub">2. <span class="lang-fr">Réinitialiser votre identifiant publicitaire</span><span class="lang-en">Reset your advertising ID</span></h2>
+          <p>
+            <span class="lang-fr">La réinitialisation crée un nouvel identifiant, ce qui coupe le lien avec les données publicitaires précédemment associées. Procédure :</span>
+            <span class="lang-en">Resetting generates a new identifier, which cuts the link with previously associated advertising data. Procedure:</span>
+          </p>
+          <ul>
+            <li>
+              <span class="lang-fr">Ouvrez <em>Paramètres Android → Google → Annonces</em> (sur certaines versions : <em>Confidentialité → Annonces</em>).</span>
+              <span class="lang-en">Open <em>Android settings → Google → Ads</em> (on some versions: <em>Privacy → Ads</em>).</span>
+            </li>
+            <li>
+              <span class="lang-fr">Appuyez sur <em>Réinitialiser l'identifiant publicitaire</em>.</span>
+              <span class="lang-en">Tap <em>Reset advertising ID</em>.</span>
+            </li>
+            <li>
+              <span class="lang-fr">Vous pouvez aussi y refuser la personnalisation des annonces.</span>
+              <span class="lang-en">You can also opt out of ad personalization there.</span>
+            </li>
+          </ul>
+          <p>
+            <span class="lang-fr">Nos partenaires conservent leurs propres journaux selon leurs politiques respectives : <a href="https://policies.google.com/privacy" rel="noopener">Google</a> et <a href="https://unity.com/legal/privacy-policy" rel="noopener">Unity</a>.</span>
+            <span class="lang-en">Our partners retain their own logs according to their respective policies: <a href="https://policies.google.com/privacy" rel="noopener">Google</a> and <a href="https://unity.com/legal/privacy-policy" rel="noopener">Unity</a>.</span>
+          </p>
+
+          <h2 id="local">3. <span class="lang-fr">Supprimer les données du jeu</span><span class="lang-en">Delete game data</span></h2>
+          <p>
+            <span class="lang-fr">La progression, les scores et les préférences sont stockés localement sur votre appareil. Pour les supprimer :</span>
+            <span class="lang-en">Progress, scores and preferences are stored locally on your device. To delete them:</span>
+          </p>
+          <ul>
+            <li>
+              <span class="lang-fr">désinstallez l'application, ou</span>
+              <span class="lang-en">uninstall the app, or</span>
+            </li>
+            <li>
+              <span class="lang-fr">effacez ses données via <em>Paramètres Android → Applications → [Nom du jeu] → Stockage → Effacer les données</em>.</span>
+              <span class="lang-en">clear its data via <em>Android settings → Apps → [Game name] → Storage → Clear data</em>.</span>
+            </li>
+          </ul>
+
+          <h2 id="email">4. <span class="lang-fr">Demande par e-mail</span><span class="lang-en">Request by email</span></h2>
+          <p>
+            <span class="lang-fr">Si vous souhaitez une suppression ou des précisions sur les données détenues par nos partenaires publicitaires, écrivez-nous. Nous transmettons et traitons les demandes sous 30 jours au plus :</span>
+            <span class="lang-en">If you want a deletion or details about data held by our advertising partners, write to us. We forward and process requests within 30 days at most:</span>
+          </p>
+          <ul>
+            <li>
+              <a href="mailto:contact@terminal-interface.studio?subject=Data%20deletion%20request">
+                <span class="lang-fr">Demander la suppression de mes données</span>
+                <span class="lang-en">Request deletion of my data</span>
+              </a>
+            </li>
+            <li>
+              <a href="mailto:contact@terminal-interface.studio?subject=Data%20access%20request">
+                <span class="lang-fr">Demander l'accès à mes données</span>
+                <span class="lang-en">Request access to my data</span>
+              </a>
+            </li>
+          </ul>
+          <p>
+            <span class="lang-fr">Précisez si possible le nom de l'application utilisée et la date de votre demande. Nos réponses sont envoyées à l'adresse e-mail depuis laquelle vous écrivez.</span>
+            <span class="lang-en">Please include the name of the app you use and the date of your request where possible. Our replies are sent to the email address you write from.</span>
+          </p>
+
+          <h2 id="jamais">5. <span class="lang-fr">Ce que nous ne détenons pas</span><span class="lang-en">What we never hold</span></h2>
+          <p>
+            <span class="lang-fr">Pour être explicite : Terminal Interface Studio ne détient <strong>aucun compte utilisateur</strong>, aucune adresse e-mail de joueur, aucun contact, aucune position GPS et aucun identifiant personnel en propre. Nous ne pouvons donc pas vous suivre d'une application à l'autre, et rien ne peut être revendu à des tiers.</span>
+            <span class="lang-en">To be explicit: Terminal Interface Studio holds <strong>no user accounts</strong>, no player email addresses, no contacts, no GPS location and no personal identifier of its own. We therefore cannot track you across apps, and no data can be resold to third parties.</span>
+          </p>
+
+          <h2 id="faq">6. <span class="lang-fr">Questions fréquentes</span><span class="lang-en">Frequently asked questions</span></h2>
+          <p>
+            <span class="lang-fr"><strong>Puis-je jouer sans voir d'annonces ?</strong> La personnalisation se désactive dans les paramètres Android (section 2). Nos applications ne proposent pas encore d'option payante anti-pubité.</span>
+            <span class="lang-en"><strong>Can I play without ads?</strong> Personalization can be turned off in Android settings (section 2). Our apps do not yet offer a paid ad-free option.</span>
+          </p>
+          <p>
+            <span class="lang-fr"><strong>Mes données de jeu sont-elles synchronisées ?</strong> Non. Elles restent sur l'appareil et sont supprimées avec l'application.</span>
+            <span class="lang-en"><strong>Is my game data synced?</strong> No. It stays on the device and is deleted with the app.</span>
+          </p>
+          <p>
+            <span class="lang-fr">Pour le détail complet des traitements, consultez notre <a href="confidentialite.html">politique de confidentialité</a>.</span>
+            <span class="lang-en">For full processing details, see our <a href="confidentialite.html">privacy policy</a>.</span>
+          </p>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="index.html">
+            <span class="brand-mark" aria-hidden="true"></span>
+            TERMINAL INTERFACE STUDIO
+          </a>
+          <p>Independent game development.<br>Building immersive digital experiences.</p>
+          <span class="mono">France · Remote</span>
+        </div>
+        <div class="footer-col">
+          <h3 class="mono">Studio</h3>
+          <ul>
+            <li><a href="index.html"><span class="lang-fr">Accueil</span><span class="lang-en">Home</span></a></li>
+            <li><a href="index.html#projects"><span class="lang-fr">Projets</span><span class="lang-en">Projects</span></a></li>
+            <li><a href="index.html#studio"><span class="lang-fr">Studio</span><span class="lang-en">Studio</span></a></li>
+            <li><a href="index.html#contact"><span class="lang-fr">Contact</span><span class="lang-en">Contact</span></a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3 class="mono">
+            <span class="lang-fr">Légal</span>
+            <span class="lang-en">Legal</span>
+          </h3>
+          <ul>
+            <li><a href="confidentialite.html"><span class="lang-fr">Confidentialité</span><span class="lang-en">Privacy</span></a></li>
+            <li><a href="suppression-donnees.html"><span class="lang-fr">Suppression des données</span><span class="lang-en">Data deletion</span></a></li>
+            <li><a href="mentions-legales.html"><span class="lang-fr">Mentions légales</span><span class="lang-en">Legal notice</span></a></li>
+            <li><a href="conditions-generales.html"><span class="lang-fr">CGU</span><span class="lang-en">Terms</span></a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span class="mono">© <span class="js-year">2026</span> Terminal Interface Studio</span>
+        <span class="mono">
+          <span class="lang-fr">Tous droits réservés</span>
+          <span class="lang-en">All rights reserved</span>
+        </span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

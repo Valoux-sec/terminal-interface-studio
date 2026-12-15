@@ -16,8 +16,12 @@ Site bilingue français / anglais, sans dépendance et sans build (HTML, CSS et 
 │   ├── galaxy-siege-renewed.html     # Page projet PRJ-01
 │   └── solarmax-renewed.html         # Page projet PRJ-02
 ├── confidentialite.html              # Politique de confidentialité (RGPD, Google Play)
+├── suppression-donnees.html          # Suppression des données (URL Play Console)
 ├── mentions-legales.html             # Mentions légales
 ├── conditions-generales.html         # Conditions générales d'utilisation
+├── docs/                             # Préparation Play Store
+│   ├── store-listing.md              # Textes de fiche store FR/EN
+│   └── in-app-disclosure.md          # Divulgation in-app, consentement, règles pubs
 ├── 404.html                          # Page d'erreur (servie par GitHub Pages)
 ├── robots.txt                        # Directives crawlers
 ├── sitemap.xml                       # Plan du site (avec hreflang)
@@ -63,6 +67,18 @@ Site en ligne : https://valoux-sec.github.io/terminal-interface-studio/
 | Adresse et SIRET | `mentions-legales.html` | Champs marqués « à compléter » / « to be completed » |
 | E-mail de contact | toutes les pages | `contact@terminal-interface.studio` est un placeholder |
 | Image de partage (OG) | `<head>` | Remplacer `assets/img/*.svg` par un PNG 1200×630 |
+
+## Conformité Google Play
+
+| Champ Play Console | Valeur |
+|---|---|
+| Politique de confidentialité | `.../confidentialite.html` |
+| Suppression des données | `.../suppression-donnees.html` |
+| Déclaration des annonces | oui (AdMob / Unity Ads) |
+| Textes de fiche (FR + EN) | `docs/store-listing.md` |
+| Divulgation et consentement in-app | `docs/in-app-disclosure.md` |
+
+Le formulaire « Data safety » doit rester cohérent avec la politique de confidentialité.
 
 ## Notes de conception
 
